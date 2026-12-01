@@ -1017,6 +1017,7 @@ BULTEN_URLS = {
     "Ağustos 2026": "https://tipografi.substack.com/p/tipografi-bulteni-agustos-2026",
     "Eylül 2026": "https://tipografi.substack.com/p/tipografi-bulteni-eylul-2026",
     "Ekim 2026": "https://tipografi.substack.com/p/tipografi-bulteni-ekim-2026",
+    "Kasım 2026": "https://tipografi.substack.com/p/tipografi-bulteni-kasim-2026",
 }
 
 POPULAR_TOPICS = [

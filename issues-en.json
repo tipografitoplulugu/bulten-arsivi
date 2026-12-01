@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-21T19:48:25+00:00",
+  "updated_at": "2026-12-01T08:11:58+00:00",
   "translation_source": "MD EN",
   "issues": [
     {
@@ -659,6 +659,13 @@
       "title": "October 2026",
       "path": "en/issues/2026-10.md",
       "url": "https://tipografi.substack.com/p/tipografi-bulteni-ekim-2026"
+    },
+    {
+      "year": 2026,
+      "month": 11,
+      "title": "November 2026",
+      "path": "en/issues/2026-11.md",
+      "url": "https://tipografi.substack.com/p/tipografi-bulteni-kasim-2026"
     }
   ]
 }

@@ -73,7 +73,7 @@ def parse_newsletter_md(file_path: Path):
     # 3. Footer temizliği
     footer_idx = content.find("Her türlü görüş ve önerini")
     if footer_idx != -1:
-        clean_content = content[:footer_idx]
+        clean_content = re.sub(r"(?:\n---\s*)?\s*(?:>\s*)?$", "", content[:footer_idx]).strip()
     else:
         clean_content = content
 
@@ -89,8 +89,8 @@ def parse_newsletter_md(file_path: Path):
         preceding = parts[i - 1].strip()
         body = parts[i + 1].strip() if i + 1 < len(parts) else ""
 
-        # Sonundaki --- çizgisini temizle
-        body = re.sub(r"\n---\s*$", "", body).strip()
+        # Sonundaki --- çizgisini ve sonraki bölümün başlık öncesi görsel/açıklama bloğunu temizle
+        body = re.sub(r"\n---\s*(?:\n+(?:!?\[[^\n]*|\*[^\n]*\*))*\s*$", "", body).strip()
 
         # Başlıktan hemen önce bir görsel açıklaması veya telif satırı var mı?
         image_credit = None
