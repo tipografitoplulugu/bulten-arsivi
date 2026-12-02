@@ -19,11 +19,11 @@ Arşivde yer alan bültenler, bağımsız haber bloklarına ayrılarak tam metin
 
 ## Özellikler
 
-* **Hızlı Tam Metin Arama (FTS5):** Aradığınız terimi (*örn: değişken yazıtipi, Monotype, Gutenberg, kaligrafi, yapay zekâ*) başlık ve paragraflar içinde milisaniyeler içinde bulur.
+* **Hızlı Tam Metin Arama:** Aradığınız terimi (*örn: değişken yazıtipi, Monotype, Gutenberg, kaligrafi, yapay zekâ*) başlık ve paragraflar içinde istemci tarafında anlık olarak bulur.
 * **Akıllı Sonuç Kartları:** Aranan anahtar kelimenin hangi aylarda ve hangi bültenlerde yer aldığını özet kaynak bilgisiyle gösterir.
 * **Yıl Bazlı Filtreleme:** 2019–2026 arasındaki belirli bir yıla odaklanarak arama yapabilme imkânı.
-* **Sıfır Dış Bağımlılık:** Harici bir veritabanı veya sunucu maliyeti gerektirmeyen hafif, taşınabilir SQLite mimarisi.
-* **İngilizce Çeviri:** Bültenlerin İngilizce çevirileri. 
+* **Saf Statik Mimari:** Canlı site (`index.html`, `app.js`, `style.css`) GitHub Pages üzerinde harici sunucu veya dış Python bağımlılığı olmadan çalışır. Arşiv kaynak verisi `tipografi_arsivi.db` (SQLite) ve `bulten_urls.json` dosyalarında tutulur; dağıtım sırasında `export_data.py` ile statik `arsiv.json` çıktısına dönüştürülür.
+* **İngilizce Çeviri:** Bültenlerin İngilizce çevirileri (`en/`, `arsiv-en.json`, `issues-en.json`).
 
 ---
 

@@ -1,32 +1,28 @@
 #!/usr/bin/env python3
 """
 Tipografi Bülteni Arşivi — Statik Veri Dışa Aktarma Aracı (export_data.py)
-SQLite veritabanındaki tüm haberleri ve app.py içindeki URL eşleştirmelerini
+SQLite veritabanındaki tüm haberleri ve bulten_urls.json içindeki URL eşleştirmelerini
 GitHub Pages için 'arsiv.json' dosyasına aktarır.
 """
 
 import json
-import re
 import sqlite3
 from datetime import datetime, timezone
 from pathlib import Path
 
 BASE_DIR = Path(__file__).resolve().parent
 DB_PATH = BASE_DIR / "tipografi_arsivi.db"
-APP_PATH = BASE_DIR / "app.py"
+URLS_PATH = BASE_DIR / "bulten_urls.json"
 OUTPUT_PATH = BASE_DIR / "arsiv.json"
 
 
-def get_bulten_urls(app_path: Path) -> dict[str, str]:
-    if not app_path.is_file():
-        return {}
-    content = app_path.read_text(encoding="utf-8")
-    match = re.search(r"BULTEN_URLS\s*=\s*(\{[\s\S]*?\n\})", content)
-    if not match:
+def get_bulten_urls(urls_path: Path = URLS_PATH) -> dict[str, str]:
+    if not urls_path.is_file():
         return {}
     try:
-        return eval(match.group(1))
-    except Exception:
+        data = json.loads(urls_path.read_text(encoding="utf-8"))
+        return data if isinstance(data, dict) else {}
+    except (OSError, json.JSONDecodeError):
         return {}
 
 
@@ -43,8 +39,8 @@ def get_issue_url(name: str, bulten_urls: dict[str, str]) -> str:
     return f"https://tipografi.substack.com/p/{slug}"
 
 
-def export_json(db_path: Path = DB_PATH, app_path: Path = APP_PATH, output_path: Path = OUTPUT_PATH) -> int:
-    bulten_urls = get_bulten_urls(app_path)
+def export_json(db_path: Path = DB_PATH, urls_path: Path = URLS_PATH, output_path: Path = OUTPUT_PATH) -> int:
+    bulten_urls = get_bulten_urls(urls_path)
 
     conn = sqlite3.connect(db_path)
     conn.row_factory = sqlite3.Row

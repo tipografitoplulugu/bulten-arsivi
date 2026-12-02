@@ -9,6 +9,7 @@ Kullanım:
 """
 
 import argparse
+import json
 import os
 import re
 import sqlite3
@@ -17,7 +18,7 @@ from pathlib import Path
 
 BASE_DIR = Path(__file__).resolve().parent
 DB_PATH = BASE_DIR / "tipografi_arsivi.db"
-APP_PATH = BASE_DIR / "app.py"
+URLS_PATH = BASE_DIR / "bulten_urls.json"
 
 AYLAR = [
     "Ocak", "Şubat", "Mart", "Nisan", "Mayıs", "Haziran",
@@ -167,36 +168,25 @@ def add_to_database(bulten_data: dict, db_path: Path):
     return eklenen
 
 
-def update_app_py_urls(ay: str, yil: int, url: str, app_path: Path):
+def update_bulten_urls(ay: str, yil: int, url: str, urls_path: Path):
     """
-    app.py içindeki BULTEN_URLS sözlüğüne yeni bülteni ekler.
+    bulten_urls.json içindeki URL eşleştirmelerine yeni bülteni ekler.
     """
-    if not app_path.is_file() or not url:
+    if not url:
         return False
 
-    app_text = app_path.read_text(encoding="utf-8")
-    key = f'"{ay} {yil}"'
-    entry = f'    "{ay} {yil}": "{url}",\n'
+    urls = {}
+    if urls_path.is_file():
+        urls = json.loads(urls_path.read_text(encoding="utf-8"))
 
-    if key in app_text:
-        print(f"ℹ️  app.py içinde {key} bağlantısı zaten mevcut.")
+    key = f"{ay} {yil}"
+    if key in urls:
+        print(f"ℹ️  {urls_path.name} içinde '{key}' bağlantısı zaten mevcut.")
         return False
 
-    # BULTEN_URLS = { ... } bloğunu bul
-    pattern = r"(BULTEN_URLS\s*=\s*\{[\s\S]*?)(\n\})"
-    match = re.search(pattern, app_text)
-    if not match:
-        print("⚠️  app.py içinde BULTEN_URLS sözlüğü bulunamadı.")
-        return False
-
-    before = match.group(1).rstrip()
-    if not before.endswith(","):
-        before += ","
-    replacement = f"{before}\n{entry}}}"
-    new_app_text = app_text[:match.start()] + replacement + app_text[match.end():]
-
-    app_path.write_text(new_app_text, encoding="utf-8")
-    print(f"✅ app.py içindeki BULTEN_URLS sözlüğüne '{ay} {yil}' eklendi.")
+    urls[key] = url
+    urls_path.write_text(json.dumps(urls, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    print(f"✅ {urls_path.name} içine '{key}' bağlantısı eklendi.")
     return True
 
 
@@ -230,16 +220,16 @@ def main():
     print("=" * 60)
 
     if args.dry_run:
-        print("🔍 [DRY-RUN] Modu devrede. Veritabanına veya app.py dosyasına yazılmadı.")
+        print("🔍 [DRY-RUN] Modu devrede. Veritabanına veya bulten_urls.json dosyasına yazılmadı.")
         return
 
     # Veritabanına ekle
     eklenen = add_to_database(data, DB_PATH)
     print(f"✅ Veritabanına {eklenen} haber başarıyla eklendi.")
 
-    # app.py güncelle
+    # bulten_urls.json güncelle
     if data["bulten_url"]:
-        update_app_py_urls(data["ay"], data["yil"], data["bulten_url"], APP_PATH)
+        update_bulten_urls(data["ay"], data["yil"], data["bulten_url"], URLS_PATH)
 
     # GitHub Pages için arsiv.json dosyasını güncelle
     try:
@@ -249,7 +239,7 @@ def main():
         print(f"⚠️  arsiv.json dışa aktarılırken hata oluştu: {e}")
 
     print("\n🚀 Tamamlandı! Şimdi GitHub'a göndermek için:")
-    print("   git add tipografi_arsivi.db app.py arsiv.json")
+    print("   git add tipografi_arsivi.db bulten_urls.json arsiv.json")
     print(f'   git commit -m "Yeni bülten eklendi: {data["ay"]} {data["yil"]}"')
     print("   git push")
 
