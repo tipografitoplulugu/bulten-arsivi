@@ -13,7 +13,8 @@
       pageTitle: "Tipografi Bülteni Arşivi",
       metaDescription: "2019’dan bu yana her ay yayımladığımız Tipografi Bülteni arşivi. Türkiye’de ve dünyada tipografi alanında öne çıkan gelişmeler.",
       language: "Dil seçimi",
-      publications: "Yayın bağlantıları",
+      publications: "Yayın ve topluluk bağlantıları",
+      directory: "Dizin",
       logoAlt: "Türkçe Tipografi Topluluğu logosu",
       brand: "Türkçe Tipografi Topluluğu",
       heroTitle: "Tipografi Bülteni Arşivi",
@@ -63,7 +64,8 @@
       pageTitle: "Typography Newsletter Archive",
       metaDescription: "Explore the Turkish Typography Society’s monthly archive, published since 2019, covering notable developments in typography in Türkiye and around the world.",
       language: "Language",
-      publications: "Publications",
+      publications: "Publication and community links",
+      directory: "Directory",
       logoAlt: "Turkish Typography Society logo",
       brand: "Turkish Typography Society",
       heroTitle: "Typography Newsletter Archive",
@@ -223,6 +225,7 @@
     if (brand) brand.textContent = t("brand");
     const brandLinks = document.querySelector(".brand-links");
     if (brandLinks) brandLinks.setAttribute("aria-label", t("publications"));
+    setText("directory-link", "directory");
     if (languageToggle) languageToggle.setAttribute("aria-label", t("language"));
     const footer = document.querySelector(".archive-footer");
     if (footer) footer.setAttribute("aria-label", t("footer"));

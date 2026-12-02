@@ -1344,7 +1344,9 @@ with st.container(key="archive_brand_row"):
         f'<div class="brand-identity"><img class="brand-logo" src="{LOGO_URL}" '
         'alt="Türkçe Tipografi Topluluğu logosu">'
         '<div><div class="brand-name">Türkçe Tipografi Topluluğu</div></div></div>'
-        '<nav class="brand-links" aria-label="Yayın bağlantıları">'
+        '<nav class="brand-links" aria-label="Yayın ve topluluk bağlantıları">'
+        '<a href="https://tipografitoplulugu.github.io/turkish-type-index/" target="_self">Dizin</a>'
+        '<span aria-hidden="true">·</span>'
         '<a href="https://tipografi.substack.com/">Substack</a>'
         '<span aria-hidden="true">·</span>'
         '<a href="https://medium.com/tipografi">Medium</a></nav></header>',
