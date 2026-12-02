@@ -30,6 +30,18 @@
       const systemTheme = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
       const theme = queryTheme === 'dark' || queryTheme === 'light' ? queryTheme : (savedTheme || systemTheme);
       document.documentElement.setAttribute('data-theme', theme);
+      const syncThemeToggle = () => {
+        const btn = document.getElementById('theme-toggle');
+        if (!btn) return;
+        const isDark = document.documentElement.getAttribute('data-theme') === 'dark';
+        const label = language === 'en'
+          ? (isDark ? 'Switch to light mode' : 'Switch to dark mode')
+          : (isDark ? 'Açık moda geç' : 'Koyu moda geç');
+        btn.setAttribute('aria-label', label);
+        btn.setAttribute('title', label);
+      };
+      syncThemeToggle();
+      document.addEventListener('DOMContentLoaded', syncThemeToggle, { once: true });
     })();
   </script>
 </head>

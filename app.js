@@ -946,10 +946,12 @@
     handleSearchSubmit,
   };
 
+  // Sync theme toggle icon and labels immediately before render/DOMContentLoaded
+  updateThemeUI(getActiveTheme());
+
   // Start
   document.addEventListener("DOMContentLoaded", () => {
     applyLanguage();
-    updateThemeUI(getActiveTheme());
     initEvents();
     loadArchiveData();
   });
