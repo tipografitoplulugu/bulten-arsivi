@@ -10,6 +10,27 @@
   <link rel="alternate" hreflang="en" href="https://tipografitoplulugu.github.io/bulten-arsivi/en/">
   <link rel="canonical" href="https://tipografitoplulugu.github.io/bulten-arsivi/">
 
+  <!-- Open Graph / Social Meta -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Türkçe Tipografi Topluluğu">
+  <meta property="og:locale" content="tr_TR">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:url" content="https://tipografitoplulugu.github.io/bulten-arsivi/">
+  <meta property="og:title" content="Tipografi Bülteni Arşivi">
+  <meta property="og:description" content="2019’dan bu yana her ay yayımladığımız Tipografi Bülteni arşivi. Türkiye’de ve dünyada tipografi alanında öne çıkan gelişmeler.">
+  <meta property="og:image" content="https://tipografitoplulugu.github.io/bulten-arsivi/logo.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1024">
+  <meta property="og:image:height" content="1024">
+  <meta property="og:image:alt" content="Türkçe Tipografi Topluluğu logosu">
+
+  <!-- Twitter Card Meta -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Tipografi Bülteni Arşivi">
+  <meta name="twitter:description" content="2019’dan bu yana her ay yayımladığımız Tipografi Bülteni arşivi. Türkiye’de ve dünyada tipografi alanında öne çıkan gelişmeler.">
+  <meta name="twitter:image" content="https://tipografitoplulugu.github.io/bulten-arsivi/logo.png">
+  <meta name="twitter:image:alt" content="Türkçe Tipografi Topluluğu logosu">
+
   <!-- Preconnect Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -21,9 +42,7 @@
     (() => {
       const savedTheme = localStorage.getItem('tipografi-archive-theme');
       const urlParams = new URLSearchParams(window.location.search);
-      const language = urlParams.has('lang')
-        ? (urlParams.get('lang') === 'en' ? 'en' : 'tr')
-        : (/\/en(?:\/|$)/.test(window.location.pathname) ? 'en' : 'tr');
+      const language = /\/en(?:\/|$)/.test(window.location.pathname) ? 'en' : 'tr';
       document.documentElement.lang = language;
       const queryTheme = urlParams.get('theme');
       const systemTheme = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';

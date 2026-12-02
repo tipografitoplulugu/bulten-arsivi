@@ -22,9 +22,7 @@
     (() => {
       const savedTheme = localStorage.getItem('tipografi-archive-theme');
       const urlParams = new URLSearchParams(window.location.search);
-      const language = urlParams.has('lang')
-        ? (urlParams.get('lang') === 'en' ? 'en' : 'tr')
-        : (/\/en(?:\/|$)/.test(window.location.pathname) ? 'en' : 'tr');
+      const language = /\/en(?:\/|$)/.test(window.location.pathname) ? 'en' : 'tr';
       document.documentElement.lang = language;
       const queryTheme = urlParams.get('theme');
       const systemTheme = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';

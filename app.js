@@ -115,10 +115,7 @@
     },
   };
 
-  const initialLanguageParams = new URLSearchParams(window.location.search);
-  let currentLanguage = initialLanguageParams.has("lang")
-    ? (initialLanguageParams.get("lang") === "en" ? "en" : "tr")
-    : (/\/en(?:\/|$)/.test(window.location.pathname) ? "en" : "tr");
+  let currentLanguage = /\/en(?:\/|$)/.test(window.location.pathname) ? "en" : "tr";
   let englishTranslations = {};
   let translationsLoaded = false;
 
