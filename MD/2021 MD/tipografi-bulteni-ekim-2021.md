@@ -84,7 +84,7 @@ Türkiye, tasarım tarihi bakımından zengin kültürel birikime sahip olmasın
 
 *Görsel: © [Typographica Library](https://library.typographica.org)*
 
-Stephen Coles ve Caren Litherland tarafından 2002 yılında kurulan Typographica, yazı ve harflemeye ilişkin kaynaklardan oluşan [dijital kitaplığını](https://library.typographica.org) duyurdu. Özellikle 18. ve 20. yüzyıllara ait 200'den fazla yazı evinin numunelerinin taranarak çevrim içi kullanıma sunulduğu [metal ve ahşap yazı numuneleri sayfası](https://library.typographica.org/specimen-books-of-metal-wood-type) incelenmeye değer! Tarihi yazı numunelerine meraklı olanlar, Jacques Andre’nin hazırladığı [dijital kitaplığa](http://jacques-andre.fr/faqtypo/BiViTy/) da bakabilir. 🇬🇧
+Stephen Coles ve Caren Litherland tarafından 2002 yılında kurulan Typographica, yazı ve harflemeye ilişkin kaynaklardan oluşan [dijital kitaplığını](https://library.typographica.org) duyurdu. Özellikle 18. ve 20. yüzyıllara ait 200’den fazla yazı evinin numunelerinin taranarak çevrim içi kullanıma sunulduğu [metal ve ahşap yazı numuneleri sayfası](https://library.typographica.org/specimen-books-of-metal-wood-type) incelenmeye değer! Tarihi yazı numunelerine meraklı olanlar, Jacques Andre’nin hazırladığı [dijital kitaplığa](http://jacques-andre.fr/faqtypo/BiViTy/) da bakabilir. 🇬🇧
 
 ---
 

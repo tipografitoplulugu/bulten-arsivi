@@ -22,7 +22,7 @@ Türkçe Tipografi Topluluğu’nun Şubat 2021 bülteninde öne çıkan haberle
 
 *Görsel: © [It’s Nice That](https://www.itsnicethat.com/news/monotype-avenir-next-world-typography-graphic-design-280121)*
 
-[Monotype](https://www.monotype.com), dünyada en yaygın kullanılan yazıyüzlerinden biri olan [Avenir](https://catalog.monotype.com/family/linotype/avenir)’i yirmi yıl sonra ilk kez [güncelledi.](https://www.itsnicethat.com/news/monotype-avenir-next-world-typography-graphic-design-280121) İlk olarak 1988 yılında [Adrian Frutiger](https://en.wikipedia.org/wiki/Adrian_Frutiger) tarafından tasarlanan Avenir, 2002 yılında Frutiger ve Monotype’ın yaratıcı yönetmeni [Akira Kobayashi](https://www.myfonts.com/person/Akira_Kobayashi/) tarafından güncellenmişti. *Avenir Next World* adlı yazı ailesi 150'den fazla alfabeyi ve dili destekleyecek şekilde genişletilmiş.
+[Monotype](https://www.monotype.com), dünyada en yaygın kullanılan yazıyüzlerinden biri olan [Avenir](https://catalog.monotype.com/family/linotype/avenir)’i yirmi yıl sonra ilk kez [güncelledi.](https://www.itsnicethat.com/news/monotype-avenir-next-world-typography-graphic-design-280121) İlk olarak 1988 yılında [Adrian Frutiger](https://en.wikipedia.org/wiki/Adrian_Frutiger) tarafından tasarlanan Avenir, 2002 yılında Frutiger ve Monotype’ın yaratıcı yönetmeni [Akira Kobayashi](https://www.myfonts.com/person/Akira_Kobayashi/) tarafından güncellenmişti. *Avenir Next World* adlı yazı ailesi 150’den fazla alfabeyi ve dili destekleyecek şekilde genişletilmiş.
 
 ---
 

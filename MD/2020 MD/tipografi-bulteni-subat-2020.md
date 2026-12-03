@@ -14,7 +14,7 @@ Türkçe Tipografi Topluluğu’nun Şubat 2020 bülteninde öne çıkan haberle
 
 *Görsel: © [The 2019 Font Purchasing Habits Survey](http://bit.ly/31vwuY8)*
 
-[Monotype](https://www.monotype.com), 2019 yılı font satın alma alışkanlıklarına yönelik yaptığı anketin sonuçlarını [açıkladı.](http://bit.ly/31vwuY8) 21.000'den fazla kişinin katıldığı ve altı dilde yapılan anketin sonuçlarına göre, müşterilerin her şeyden önce istediği özelliklerin; harf döşemesi ve uyumlaması iyi hazırlanmış, bağ ve alternatif seçenekleri olan, çok sayıda ağırlığa sahip yazıyüzleri olduğu görülmüş. Yazıyüzünün herhangi bir ödül kazanıp kazanmadığını katılımcıların % 3'ünden daha azının önemsediği ortaya çıkmış. Anket sonuçlarının detayı bir şekilde paylaşan [Mary Catherine Pflug](https://www.marycatherine.design)’ın yazısına aşağıdaki bağlantıdan erişebilirsiniz. (İng.)
+[Monotype](https://www.monotype.com), 2019 yılı font satın alma alışkanlıklarına yönelik yaptığı anketin sonuçlarını [açıkladı.](http://bit.ly/31vwuY8) 21.000’den fazla kişinin katıldığı ve altı dilde yapılan anketin sonuçlarına göre, müşterilerin her şeyden önce istediği özelliklerin; harf döşemesi ve uyumlaması iyi hazırlanmış, bağ ve alternatif seçenekleri olan, çok sayıda ağırlığa sahip yazıyüzleri olduğu görülmüş. Yazıyüzünün herhangi bir ödül kazanıp kazanmadığını katılımcıların % 3’ünden daha azının önemsediği ortaya çıkmış. Anket sonuçlarının detayı bir şekilde paylaşan [Mary Catherine Pflug](https://www.marycatherine.design)’ın yazısına aşağıdaki bağlantıdan erişebilirsiniz. (İng.)
 
 ---
 

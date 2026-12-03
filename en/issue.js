@@ -15,15 +15,32 @@
     }[char]));
   }
 
-  function renderInline(markdown) {
-    let html = escapeHtml(markdown);
-    html = html.replace(/!\[([^\]]*)\]\((https?:\/\/[^\s)]+)\)/g, '<img src="$2" alt="$1" loading="lazy">');
-    html = html.replace(/\[([^\]]+)\]\((https?:\/\/[^\s)]+)\)/g, '<a href="$2" target="_blank" rel="noopener noreferrer">$1</a>');
+  // A URL may contain one level of balanced parentheses, e.g. Wikipedia links.
+  const URL_PATTERN = "https?:\\/\\/(?:[^\\s()]|\\([^\\s()]*\\))+";
+  const IMAGE_RE = new RegExp(`!\\[([^\\]]*)\\]\\((${URL_PATTERN})\\)`, "g");
+  const LINK_RE = new RegExp(`\\[([^\\]]+)\\]\\((${URL_PATTERN})\\)`, "g");
+
+  function applyEmphasis(html) {
     html = html.replace(/\*\*([^*]+)\*\*/g, "<strong>$1</strong>");
     html = html.replace(/(?<!\*)\*([^*]+)\*(?!\*)/g, "<em>$1</em>");
-    html = html.replace(/__([^_]+)__/g, "<strong>$1</strong>");
-    html = html.replace(/_([^_]+)_/g, "<em>$1</em>");
-    html = html.replace(/`([^`]+)`/g, "<code>$1</code>");
+    html = html.replace(/(?<!\w)__([^_]+)__(?!\w)/g, "<strong>$1</strong>");
+    html = html.replace(/(?<!\w)_([^_]+)_(?!\w)/g, "<em>$1</em>");
+    return html;
+  }
+
+  function renderInline(markdown) {
+    // Finished tags are parked behind placeholders so that the emphasis rules
+    // never run over attribute values such as URLs or target="_blank".
+    const parked = [];
+    const park = (html) => `\u0000${parked.push(html) - 1}\u0000`;
+    let html = escapeHtml(markdown);
+    html = html.replace(/`([^`]+)`/g, (_, code) => park(`<code>${code}</code>`));
+    html = html.replace(IMAGE_RE, (_, alt, src) => park(`<img src="${src}" alt="${alt}" loading="lazy">`));
+    html = html.replace(LINK_RE, (_, label, href) => park(`<a href="${href}" target="_blank" rel="noopener noreferrer">${applyEmphasis(label)}</a>`));
+    html = applyEmphasis(html);
+    for (let pass = 0; pass < 3 && html.includes("\u0000"); pass += 1) {
+      html = html.replace(/\u0000(\d+)\u0000/g, (_, index) => parked[Number(index)]);
+    }
     return html;
   }
 

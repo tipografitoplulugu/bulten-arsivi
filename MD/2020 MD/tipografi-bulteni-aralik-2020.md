@@ -66,7 +66,7 @@ Joe Galbreath tarafından başlatılan [Letraset veritabanı](https://instantlet
 
 *Görsel: © [BBC](https://www.bbc.com/turkce/haberler-dunya-55187680)*
 
-[BBC’nin haberine göre,](https://www.bbc.com/turkce/haberler-dunya-55187680) Almanya, Naziler tarafından yapılan eklemeler sebebiyle fonetik alfabesini yenileyecek. Almanca fonetik alfabesindeki “D” harfi için “David” (Davud), “N” harfi için “Nathan” ve “Z” harfi için de “Zacharias” (Zekeriya) gibi Yahudi sözcükleri, 1933–1945 yılları arasında hüküm süren Nazi yönetimi sırasında değiştirilmişti. Şimdi ise Alman Standardizasyon Enstitüsü’ne (DIN) bağlı uzmanlar, 2022'de kamuoyuna duyurulacak yeni bir fonetik alfabe üzerinde çalışıyor.
+[BBC’nin haberine göre,](https://www.bbc.com/turkce/haberler-dunya-55187680) Almanya, Naziler tarafından yapılan eklemeler sebebiyle fonetik alfabesini yenileyecek. Almanca fonetik alfabesindeki “D” harfi için “David” (Davud), “N” harfi için “Nathan” ve “Z” harfi için de “Zacharias” (Zekeriya) gibi Yahudi sözcükleri, 1933–1945 yılları arasında hüküm süren Nazi yönetimi sırasında değiştirilmişti. Şimdi ise Alman Standardizasyon Enstitüsü’ne (DIN) bağlı uzmanlar, 2022’de kamuoyuna duyurulacak yeni bir fonetik alfabe üzerinde çalışıyor.
 
 ---
 

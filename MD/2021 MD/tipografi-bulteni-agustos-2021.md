@@ -70,7 +70,7 @@ Ankara Büyükşehir Belediyesi tarafından Ankara’daki mahalle, cadde ve soka
 
 *Görsel: © [Lettermatic.com](https://lettermatic.com/custom/starbucks)*
 
-Riley Cran’in başında olduğu [Lettermatic](https://lettermatic.com/custom/starbucks), Starbucks için yeni bir yazıyüzü tasarladı. Starbucks’ın yaratıcı yönetmeni Rob Stanton’ın koordinatörlüğünde 1970'lerden ilham alan SoDo adı verilen yazı ailesi tasarlandı. Starbucks’ın kendi ölçü tanımına atıfta bulunarak büyük ölçekler için *Grande*, başlıklar için *Tall* ve metinler için *Short* adı verilen üç ağırlığı kapsıyor.
+Riley Cran’in başında olduğu [Lettermatic](https://lettermatic.com/custom/starbucks), Starbucks için yeni bir yazıyüzü tasarladı. Starbucks’ın yaratıcı yönetmeni Rob Stanton’ın koordinatörlüğünde 1970’lerden ilham alan SoDo adı verilen yazı ailesi tasarlandı. Starbucks’ın kendi ölçü tanımına atıfta bulunarak büyük ölçekler için *Grande*, başlıklar için *Tall* ve metinler için *Short* adı verilen üç ağırlığı kapsıyor.
 
 ---
 
@@ -80,7 +80,7 @@ Riley Cran’in başında olduğu [Lettermatic](https://lettermatic.com/custom/s
 
 Twitter, yeni yazıyüzü Chirp’i kullanmaya başladıklarını [duyurdu](https://twitter.com/TwitterDesign/status/1425505308563099650). Twitter’ı oluşturan sesleri yansıtan, esnek ve etkileyici, cesur, çevik ve eğlenceli bir yazıyüzü tasarlama hedefiyle ocak ayında çalışmalarına başlanan Chirp, ünlü yazı evi [Grilli Type](https://www.grillitype.com) ile iş birliğinde geliştirildi. Latincenin dışında ayrıca Japonca, Çince ve Arapça sürümlerinin de geliştirilmeye başlandığını belirten Twitter’ın Yaratıcı Yönetmeni [Derrit DeRouen](https://www.derritderouen.com), kendi hesabında yeni yazıyüzünün geliştirilme sürecini [anlattı.](https://twitter.com/DerritDeRouen/status/1354548649561186306) 🇬🇧
 
-Twitter’ın yaptığı değişiklik kullanıcıların çoğunluğu mutlu etmemiş görünüyor. Öyle ki, kullanıcıların %50'si yeni yazıyüzünün baş ağrısına neden olduğunu ve daha az okunur olduğunu söyleyerek yapılan değişiklikten şikayet etti. Hatta bazı kullanıcılar, *Takip Et* ve *Takip Etmeyi Bırak* düğmelerinin karıştırılmasına yol açabilecek bir değişiklikle şaşkına döndü. Aaron Mak’ın neler olup bittiğini daha iyi anlamak için 8chan’ın kurucusu Fredrick Brennan ile [görüşmesinin](https://slate.com/technology/2021/08/twitter-font-redesign-chirp-franklin-gothic.html) ardından, Daniel Piper da kullanıcıların memnuniyetsizliğine [değinmiş](https://www.creativebloq.com/amp/news/new-twitter-font?mc_cid=c09e6e0c9e&mc_eid=48a95a3cf1). 🇬🇧
+Twitter’ın yaptığı değişiklik kullanıcıların çoğunluğu mutlu etmemiş görünüyor. Öyle ki, kullanıcıların %50’si yeni yazıyüzünün baş ağrısına neden olduğunu ve daha az okunur olduğunu söyleyerek yapılan değişiklikten şikayet etti. Hatta bazı kullanıcılar, *Takip Et* ve *Takip Etmeyi Bırak* düğmelerinin karıştırılmasına yol açabilecek bir değişiklikle şaşkına döndü. Aaron Mak’ın neler olup bittiğini daha iyi anlamak için 8chan’ın kurucusu Fredrick Brennan ile [görüşmesinin](https://slate.com/technology/2021/08/twitter-font-redesign-chirp-franklin-gothic.html) ardından, Daniel Piper da kullanıcıların memnuniyetsizliğine [değinmiş](https://www.creativebloq.com/amp/news/new-twitter-font?mc_cid=c09e6e0c9e&mc_eid=48a95a3cf1). 🇬🇧
 
 ---
 

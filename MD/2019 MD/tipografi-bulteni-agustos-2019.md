@@ -82,7 +82,7 @@ Yunanistan’ın Girit adasında bulunan [Tipografi Müzesi](http://www.typograp
 
 *Görsel: © [Ikea’nın 2020 (solda) ve 2019 kataloğunun (sağda) ayrıntıları. [Fotoğraflar: Ikea]](https://www.fastcompany.com/90393259/ikea-is-quietly-changing-its-brand-again-for-a-very-good-reason)*
 
-2009 yılında markanın yazıyüzünü Futura’dan Verdana’ya değiştirerek adından söz ettiren IKEA, [yeni bir yazıyüzüne geçiyor](http://bit.ly/30GqCue). Google tarafından 2016 yılında tasarlanan [Noto Sans](https://fonts.google.com/specimen/Noto+Sans)’ı 2020 yılından itibaren kullanacağını açıklayan markanın bu tercihinin arka planında, IKEA gibi küresel bir şirket için çok önemli olan evrensel dil desteği bulunuyor. Hâlihazırda 800'den fazla dili destekleyen Noto Sans, 300.000 glif içeriyor.
+2009 yılında markanın yazıyüzünü Futura’dan Verdana’ya değiştirerek adından söz ettiren IKEA, [yeni bir yazıyüzüne geçiyor](http://bit.ly/30GqCue). Google tarafından 2016 yılında tasarlanan [Noto Sans](https://fonts.google.com/specimen/Noto+Sans)’ı 2020 yılından itibaren kullanacağını açıklayan markanın bu tercihinin arka planında, IKEA gibi küresel bir şirket için çok önemli olan evrensel dil desteği bulunuyor. Hâlihazırda 800’den fazla dili destekleyen Noto Sans, 300.000 glif içeriyor.
 
 ---
 
@@ -98,7 +98,7 @@ Yunanistan’ın Girit adasında bulunan [Tipografi Müzesi](http://www.typograp
 
 *Görsel: © [Arcade Game Typography](https://www.amazon.com/Arcade-Game-Typography-Pixel-Type/dp/0500021740/ref=sr_1_1?keywords=9780500021743&qid=1566989143&s=gateway&sr=8-1)*
 
-[Monotype](https://www.monotype.com)’da yazı tasarımcısı olarak çalışan [Toshi Omagari](https://twitter.com/tosche_e)’nin [Arcade Game Typography](https://www.amazon.com/Arcade-Game-Typography-Pixel-Type/dp/0500021740/ref=sr_1_1?keywords=9780500021743&qid=1566989143&s=gateway&sr=8-1) başlıklı kitabı, 2019 yılının tipografi kitapları arasında yerini alacak. [Thames & Hudson](https://thamesandhudson.com) tarafından ekim ayında yayımlanacak kitap, 1970, 1980 ve 1990'ların oyun dünyasında piksel yazıyüzlerinin büyüleyici dünyasını okurlarına sunuyor. Super Sprint, Marble Madness ve Space Harrier gibi oyunlardan daha az bilinenlere kadar eklektik bir tipografi yelpazesini toplayan *Arcade Game Typography*, oyuncular, tasarımcılar ve illüstratörler için nostalji gezisi vaat ediyor.
+[Monotype](https://www.monotype.com)’da yazı tasarımcısı olarak çalışan [Toshi Omagari](https://twitter.com/tosche_e)’nin [Arcade Game Typography](https://www.amazon.com/Arcade-Game-Typography-Pixel-Type/dp/0500021740/ref=sr_1_1?keywords=9780500021743&qid=1566989143&s=gateway&sr=8-1) başlıklı kitabı, 2019 yılının tipografi kitapları arasında yerini alacak. [Thames & Hudson](https://thamesandhudson.com) tarafından ekim ayında yayımlanacak kitap, 1970, 1980 ve 1990’ların oyun dünyasında piksel yazıyüzlerinin büyüleyici dünyasını okurlarına sunuyor. Super Sprint, Marble Madness ve Space Harrier gibi oyunlardan daha az bilinenlere kadar eklektik bir tipografi yelpazesini toplayan *Arcade Game Typography*, oyuncular, tasarımcılar ve illüstratörler için nostalji gezisi vaat ediyor.
 
 ---
 

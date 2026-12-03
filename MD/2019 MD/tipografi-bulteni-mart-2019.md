@@ -174,7 +174,7 @@ Sean Adams’ın yeni kitabı [The Designer’s Dictionary of Type](https://amzn
 
 *Görsel: © typotheque.com*
 
-Peter Bil’ak, on bir yıl önce çalışmaya başladıkları sans serif yazıyüzü [Ping](http://bit.ly/2UTgNG9)’i yayımladıklarını duyurdu. En az sayıda kalem darbesiyle oluşturulan ve tüm dünya dillerinin %65'ini destekleyen Ping, açık-yazı özellikleriyle dokuz ağırlığa sahip.
+Peter Bil’ak, on bir yıl önce çalışmaya başladıkları sans serif yazıyüzü [Ping](http://bit.ly/2UTgNG9)’i yayımladıklarını duyurdu. En az sayıda kalem darbesiyle oluşturulan ve tüm dünya dillerinin %65’ini destekleyen Ping, açık-yazı özellikleriyle dokuz ağırlığa sahip.
 
 1–5 Ağustos 2018 tarihleri arasında Amerika Birleşik Devletleri’nin Portland kentinde düzenlenen TypeCon Tipografi Konferansı’nda yapılan sunumların video kayıtlarını etkinliğin [Youtube](http://bit.ly/2Op8boy) hesabından izleyebilirsiniz.
 

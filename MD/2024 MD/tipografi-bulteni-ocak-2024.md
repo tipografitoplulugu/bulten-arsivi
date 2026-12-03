@@ -22,7 +22,7 @@ Türkiye Cumhuriyeti’nin Kuruluşunun 100. Yıl Dönümü Etkinlikleri kapsam�
 
 *Görsel: © [CoBAC Workspace](https://youtu.be/J6pg9Y4DZdk)*
 
-[CoBAC Workspace](https://cobac.work/)’in, Cumhuriyet’in kuruluşundan günümüze Türkiye’de yayımlanmış kitap kapaklarından bir derleme sunan ve 3–31 Mayıs 2023 tarihleri arasında açılan “İlk Görü: Kitabı Kapağından Okumak” sergisi kapsamında düzenlenen söyleşide, kurucu üyemiz Ömer Durmaz ile İshak Reyna, Yalçın Armağan moderatörlüğünde kitap kapağı tasarımcılarının öncülerini [konuştu](https://youtu.be/J6pg9Y4DZdk). Ayrıca Merve Akbaş’ın yayıncılığın büyümesinin kapak tasarımlarına yansıması üzerine Ömer Durmaz ve Davut Yücel ile yaptığı röportajı [Litros Sanat](https://www.litrossanat.com/yayinciligin-buyumesi-kapak-tasarimlarina-yansidi/)’ta yayımlandı.
+[CoBAC Workspace](https://cobac.work/)’in, Cumhuriyet’in kuruluşundan günümüze Türkiye’de yayımlanmış kitap kapaklarından bir derleme sunan ve 3–31 Mayıs 2023 tarihleri arasında açılan “İlk Görü: Kitabı Kapağından Okumak” sergisi kapsamında düzenlenen söyleşide, kurucu üyemiz Ömer Durmaz ile İshak Reyna, Yalçın Armağan moderatörlüğünde kitap kapağı tasarımcılarının öncülerini [konuştu](https://youtu.be/J6pg9Y4DZdk). Ayrıca Merve Akbaş’ın yayıncılığın büyümesinin kapak tasarımlarına yansıması üzerine Ömer Durmaz ve Davut Yücel ile yaptığı röportajı [Litros Sanat](https://www.litrossanat.com/yayinciligin-buyumesi-kapak-tasarimlarina-yansidi/)’ta yayımlandı.
 
 ---
 

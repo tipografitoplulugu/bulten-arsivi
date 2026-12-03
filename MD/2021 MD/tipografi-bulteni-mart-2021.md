@@ -56,7 +56,7 @@ Letterform Archive, *Letterform Lectures* kapsamında yapılan seminerleri [Vime
 
 *Görsel: © [proxima-vara.marksimonson.com](http://proxima-vara.marksimonson.com)*
 
-[Mark Simonson](https://www.marksimonson.com)’ın ünlü yazıyüzü [Proxima Nova](https://www.marksimonson.com/fonts/view/proxima-nova)’nın değişken sürümü [Proxima Vara](https://proxima-vara.marksimonson.com) yayımlandı. Simonson’un 1980'lerin başında eskizlerini çizmeye başladığı 1990'ların başında *Visigothic* adıyla ortaya çıkan ünlü yazı ailesi, 1994 yılında Proxima Sans adıyla kamuoyuna duyuruldu. 2002 yılında Gotham’ın popülerliğinin artması, geometrik yazılara yeni bir talep yarattı ve bu durum Proxima Sans’ın önünü açtı. Aynı yıl Rolling Stone dergisi, Matthew Ball yönetimindeki yeniden tasarımının bir parçası olarak Proxima Sans’ı kullanmaya başladı. Proxima Sans’ın yeniden gözden geçirilen sürümü Proxima Nova ise ilk kez ticari olarak 2005 yılında satışa sunuldu.
+[Mark Simonson](https://www.marksimonson.com)’ın ünlü yazıyüzü [Proxima Nova](https://www.marksimonson.com/fonts/view/proxima-nova)’nın değişken sürümü [Proxima Vara](https://proxima-vara.marksimonson.com) yayımlandı. Simonson’un 1980’lerin başında eskizlerini çizmeye başladığı 1990’ların başında *Visigothic* adıyla ortaya çıkan ünlü yazı ailesi, 1994 yılında Proxima Sans adıyla kamuoyuna duyuruldu. 2002 yılında Gotham’ın popülerliğinin artması, geometrik yazılara yeni bir talep yarattı ve bu durum Proxima Sans’ın önünü açtı. Aynı yıl Rolling Stone dergisi, Matthew Ball yönetimindeki yeniden tasarımının bir parçası olarak Proxima Sans’ı kullanmaya başladı. Proxima Sans’ın yeniden gözden geçirilen sürümü Proxima Nova ise ilk kez ticari olarak 2005 yılında satışa sunuldu.
 
 ---
 
@@ -162,7 +162,7 @@ Bir tasarım ürününe bakıp güzel göründüğünü fark etmek kolay, neden 
 
 *Görsel: © [Hyperglot](https://hyperglot.rosettatype.com)*
 
-[Rosetta Type Foundry](https://www.rosettatype.com), yazıtipinin hangi dilleri desteklediğinin ve yaklaşık kaç kişinin o dili kullandığının bilgisini veren [Hyperglot](https://hyperglot.rosettatype.com)’u duyurdu. Python üzerinde geliştirilen ve bir dil tarafından kullanılan genelgeçer karakter setini sunan [Hyperglot](https://hyperglot.rosettatype.com), 640'tan fazla dili kapsayan veritabanı ile devam eden açık kaynaklı bir proje.
+[Rosetta Type Foundry](https://www.rosettatype.com), yazıtipinin hangi dilleri desteklediğinin ve yaklaşık kaç kişinin o dili kullandığının bilgisini veren [Hyperglot](https://hyperglot.rosettatype.com)’u duyurdu. Python üzerinde geliştirilen ve bir dil tarafından kullanılan genelgeçer karakter setini sunan [Hyperglot](https://hyperglot.rosettatype.com), 640’tan fazla dili kapsayan veritabanı ile devam eden açık kaynaklı bir proje.
 
 ---
 

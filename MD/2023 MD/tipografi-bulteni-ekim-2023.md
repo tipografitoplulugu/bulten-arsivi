@@ -18,7 +18,7 @@ Eskişehir Osmangazi Üniversitesi Sanat ve Tasarım Fakültesi, Eğitim Fakült
 
 ---
 
-## DALL-E 3'e tipografi desteği
+## DALL-E 3’e tipografi desteği
 
 *Görsel: © [DALL-E 3](https://openai.com/dall-e-3)*
 

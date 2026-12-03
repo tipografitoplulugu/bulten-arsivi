@@ -40,7 +40,7 @@ CIA, yeni yılla birlikte yeni bir görünüme geçtiğini [duyurdu](https://twi
 
 *Görsel: © [JKR Global](https://www.itsnicethat.com/news/burger-king-rebrand-jkr-graphic-design-070121)*
 
-[Colophon Foundry](https://www.colophon-foundry.org/), 1960'lardaki logosuna geri dönen Burger King için markalama ajansı [JKR Global](https://www.jkrglobal.com/) yönetiminde, *Flame *adını verdikleri “insanların bir ısırık almak isteyecekleri bir yazı ailesi” [tasarlamış.](https://www.itsnicethat.com/news/burger-king-rebrand-jkr-graphic-design-070121)
+[Colophon Foundry](https://www.colophon-foundry.org/), 1960’lardaki logosuna geri dönen Burger King için markalama ajansı [JKR Global](https://www.jkrglobal.com/) yönetiminde, *Flame *adını verdikleri “insanların bir ısırık almak isteyecekleri bir yazı ailesi” [tasarlamış.](https://www.itsnicethat.com/news/burger-king-rebrand-jkr-graphic-design-070121)
 
 ---
 
@@ -48,7 +48,7 @@ CIA, yeni yılla birlikte yeni bir görünüme geçtiğini [duyurdu](https://twi
 
 *Görsel: © [The Times.](https://www.thetimes.co.uk/article/mongolia-abandons-soviet-past-by-restoring-alphabet-rsvcgqmxd)*
 
-Moğolistan, Rusya’nın etkisinden kaçınmak için Sovyetler Birliği tarafından belirlenen Kiril alfabesinin yerine 2025 yılına kadar geleneksel alfabesine geçme planlarını [açıkladı.](https://www.thetimes.co.uk/article/mongolia-abandons-soviet-past-by-restoring-alphabet-rsvcgqmxd) 1940'larda Kiril alfabesine geçen Moğol Halk Cumhuriyeti’nde 1990 yılındaki Moğol devriminden sonra, geleneksel Moğol alfabesinin Kiril alfabesinin yerini alacağı düşünülmüş, ancak plan sonunda iptal edilmişti.
+Moğolistan, Rusya’nın etkisinden kaçınmak için Sovyetler Birliği tarafından belirlenen Kiril alfabesinin yerine 2025 yılına kadar geleneksel alfabesine geçme planlarını [açıkladı.](https://www.thetimes.co.uk/article/mongolia-abandons-soviet-past-by-restoring-alphabet-rsvcgqmxd) 1940’larda Kiril alfabesine geçen Moğol Halk Cumhuriyeti’nde 1990 yılındaki Moğol devriminden sonra, geleneksel Moğol alfabesinin Kiril alfabesinin yerini alacağı düşünülmüş, ancak plan sonunda iptal edilmişti.
 
 [OKUMA ÖNERİSİ >> Söyleşi: Cem Eskinazi — *Dünyanın önde gelen yazı evlerinden Occupant Fonts’ta çalışan Cem Eskinazi ile pazarlama iletişimi eğitiminden yazı…*](https://medium.com/tipografi/s%C3%B6yle%C5%9Fi-cem-eskinazi-a8794f1afde4)
 
@@ -130,7 +130,7 @@ Johann David Steingruber (1702–1787), 1773 yılında alfabe harf biçimlerinde
 
 ## Karşıtların Çekiciliği: Magnet’i Tasarlamak
 
-*Görsel: © [2015'te KABK’taki TypeMedia programından eskiz defteri](https://frerejones.com/blog/opposites-attract)*
+*Görsel: © [2015’te KABK’taki TypeMedia programından eskiz defteri](https://frerejones.com/blog/opposites-attract)*
 
 Berlin’de çalışan bağımsız yazı tasarımcısı [Inga Plönnigs](https://www.ingaploennigs.com), Frere-Jones üzerinden satışa sunulan [Magnet](https://frerejones.com/families/magnet) yazıyüzünün hikayesini [özetlemiş](https://frerejones.com/blog/opposites-attract). 🇬🇧
 

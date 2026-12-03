@@ -50,7 +50,7 @@ Otobüste karşılaştığı otistik çocuğun çizimlerinden etkilenen, Porteki
 
 ## Bülent Yüksel’den yeni yazıyüzü: Bodrum Sans
 
-[Bülent Yüksel](https://www.myfonts.com/person/Bülent_Yüksel/)’in tasarladığı yazıyüzü [Bodrum Sans](http://bit.ly/2Vz0X3O) Myfonts’da satışa sunuldu. 650'den fazla glif ile çoklu dil desteği sunan Bodrum Sans, yirmi ağırlığa sahip.
+[Bülent Yüksel](https://www.myfonts.com/person/Bülent_Yüksel/)’in tasarladığı yazıyüzü [Bodrum Sans](http://bit.ly/2Vz0X3O) Myfonts’da satışa sunuldu. 650’den fazla glif ile çoklu dil desteği sunan Bodrum Sans, yirmi ağırlığa sahip.
 
 ---
 
@@ -106,7 +106,7 @@ Tyler Finck tarafından 2018 yılında kurulan [Etcerera Yazı Evi](https://www.
 
 *Görsel: © [vox.com](https://www.vox.com/)*
 
-1970'lerin popüler serif yazıyüzlerinin *Chobani* ve *Glossier* gibi markaların tercih etmesiyle yükselişi üzerine Eliza Brooke’un [yazısı](http://bit.ly/2Dv8SrZ). (İng.)
+1970’lerin popüler serif yazıyüzlerinin *Chobani* ve *Glossier* gibi markaların tercih etmesiyle yükselişi üzerine Eliza Brooke’un [yazısı](http://bit.ly/2Dv8SrZ). (İng.)
 
 ---
 

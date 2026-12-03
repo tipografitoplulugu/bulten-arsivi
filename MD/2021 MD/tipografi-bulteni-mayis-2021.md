@@ -34,7 +34,7 @@ Veri bilimcisi [Michael Li](https://tianhui.li/), en iyi 1000 ağ sayfasını in
 
 ---
 
-## 2021'in favori yazıyüzünün radikal kökenleri
+## 2021’in favori yazıyüzünün radikal kökenleri
 
 *Görsel: © [Simon Abranowicz](https://www.gq.com/story/windsor-a-radical-font)*
 

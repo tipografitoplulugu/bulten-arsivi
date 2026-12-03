@@ -104,7 +104,7 @@ Gelecek vadeden ve tanınmış yazı tasarımcılarıyla yapılan on bir özel r
 
 *Görsel: © [Letter Library](https://letterlibrary.org/view/tour/200-years-walbaum-antiqua/introduction-r17/)*
 
-1800'lerde tasarlanmasına rağmen yaygın olarak kullanılması 20. yüzyılı bulan Walbaum-Antiqua’nın iki yüzyıllık evriminin izini süren bir [yazı](https://letterlibrary.org/view/tour/200-years-walbaum-antiqua/introduction-r17/). 🇬🇧
+1800’lerde tasarlanmasına rağmen yaygın olarak kullanılması 20. yüzyılı bulan Walbaum-Antiqua’nın iki yüzyıllık evriminin izini süren bir [yazı](https://letterlibrary.org/view/tour/200-years-walbaum-antiqua/introduction-r17/). 🇬🇧
 
 ---
 

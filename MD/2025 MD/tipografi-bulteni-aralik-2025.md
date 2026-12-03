@@ -144,7 +144,7 @@ Pentagram’da sanat yönetmeni olan Nigel Cottier’in “[Alphabetical Playgro
 
 *Görsel: © “[*Meşkin Efendisi: Hasan Çelebi ile Nehir Söyleşi*](https://www.albarakakultur.com/meskin-efendisi)”*
 
-Geçtiğimiz şubat ayında hayatını kaybeden Hasan Çelebi’nin (1937–2025) yaşamına ve sanat yolculuğuna odaklanan “[Meşkin Efendisi: Hasan Çelebi ile Nehir Söyleşi](https://www.albarakakultur.com/meskin-efendisi)” başlıklı kitap, Feride Bozcu imzasıyla yayımlandı. Okuru Çelebi’nin çocukluğundan başlayarak İstanbul’un medrese atmosferine, meşk halkalarına, Osmanlı bakiyesi ustalarla kurduğu derin ustalık-çıraklık ilişkisine götüren kitap, yüzlerce talebenin yetiştiği modern atölyelere doğru bir yolculuğa çıkarıyor.
+Geçtiğimiz şubat ayında hayatını kaybeden Hasan Çelebi’nin (1937–2025) yaşamına ve sanat yolculuğuna odaklanan “[Meşkin Efendisi: Hasan Çelebi ile Nehir Söyleşi](https://www.albarakakultur.com/meskin-efendisi)” başlıklı kitap, Feride Bozcu imzasıyla yayımlandı. Okuru Çelebi’nin çocukluğundan başlayarak İstanbul’un medrese atmosferine, meşk halkalarına, Osmanlı bakiyesi ustalarla kurduğu derin ustalık-çıraklık ilişkisine götüren kitap, yüzlerce talebenin yetiştiği modern atölyelere doğru bir yolculuğa çıkarıyor.
 
 ---
 

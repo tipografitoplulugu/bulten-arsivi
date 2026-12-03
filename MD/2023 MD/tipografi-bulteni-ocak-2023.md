@@ -10,7 +10,7 @@ Türkçe Tipografi Topluluğu’nun Ocak 2023 bülteninde öne çıkan haberler,
 
 ---
 
-## Kadınların matbaa kültürüne katkılarına yönelik kitap: “Women in Print 2"
+## Kadınların matbaa kültürüne katkılarına yönelik kitap: “Women in Print 2”
 
 *Görsel: © [Women in Print 2](https://www.kobo.com/tr/tr/ebook/women-in-print-2)*
 

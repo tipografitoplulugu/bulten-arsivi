@@ -36,7 +36,7 @@ def get_issue_url(name: str, bulten_urls: dict[str, str]) -> str:
         return bulten_urls[clean_name]
     tr_map = str.maketrans("çğıöşüÇĞİÖŞÜ", "cgiosuCGIOSU")
     slug = clean_name.lower().translate(tr_map).replace(" ", "-")
-    return f"https://tipografi.substack.com/p/{slug}"
+    return f"https://tipografi.substack.com/p/tipografi-bulteni-{slug}"
 
 
 def export_json(db_path: Path = DB_PATH, urls_path: Path = URLS_PATH, output_path: Path = OUTPUT_PATH) -> int:

@@ -184,7 +184,7 @@ Facebook, fotoğraflardaki yazıların stilini tek bir sözcük kullanarak kopya
 
 *Görsel: © [TDC](https://www.tdc.org/competitions/typeface-design-winners-2021/)*
 
-Type Directors Club’ın bu yıl yirmi dördüncüsünü düzenlediği yazı tasarımı yarışmasının kazananları [belli oldu.](https://www.tdc.org/competitions/typeface-design-winners-2021/) 220'den fazla başvurunun arasından seçilen yirmi tasarım, TDC’nin ağ sayfasında sergilenmeye başladı. Öğrenci kategorisinde Birincilik Ödülü’nün kazananı ise *Gesto *adlı yazı ailesi ile İtalya’dan [Ruggero Magri](https://www.instagram.com/p/CMupRxUB0nR/) oldu. Magri, Royal Academy of Art’ta (KABK) [TypeMedia Yazı Tasarımı Programı](https://typemedia.org)’nın öğrencisi.
+Type Directors Club’ın bu yıl yirmi dördüncüsünü düzenlediği yazı tasarımı yarışmasının kazananları [belli oldu.](https://www.tdc.org/competitions/typeface-design-winners-2021/) 220’den fazla başvurunun arasından seçilen yirmi tasarım, TDC’nin ağ sayfasında sergilenmeye başladı. Öğrenci kategorisinde Birincilik Ödülü’nün kazananı ise *Gesto *adlı yazı ailesi ile İtalya’dan [Ruggero Magri](https://www.instagram.com/p/CMupRxUB0nR/) oldu. Magri, Royal Academy of Art’ta (KABK) [TypeMedia Yazı Tasarımı Programı](https://typemedia.org)’nın öğrencisi.
 
 ---
 

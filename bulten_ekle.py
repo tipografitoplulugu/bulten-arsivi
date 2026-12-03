@@ -10,7 +10,6 @@ Kullanım:
 
 import argparse
 import json
-import os
 import re
 import sqlite3
 import unicodedata
@@ -25,6 +24,17 @@ AYLAR = [
     "Temmuz", "Ağustos", "Eylül", "Ekim", "Kasım", "Aralık"
 ]
 
+# Haber olmayan, arşive eklenmemesi gereken H2 başlıkları (küçük harfle).
+YOK_SAYILAN_BASLIKLAR = {"topluluk bağlantıları"}
+
+_URL_DESENI = re.compile(r"\]\([^)]*\)|<https?://[^>]*>|https?://[^\s)\]>]+")
+
+
+def duz_tirnak_sayisi(text: str) -> int:
+    """Bağlantılar dışındaki düz tırnak (' ve ") sayısını döndürür."""
+    duz_metin = _URL_DESENI.sub("", text)
+    return duz_metin.count("'") + duz_metin.count('"')
+
 
 def normalize_turkish_lower(text: str) -> str:
     """Türkçe karakterleri güvenli küçük harfe ve slug'a çevirir."""
@@ -36,7 +46,8 @@ def parse_newsletter_md(file_path: Path):
     """
     Markdown dosyasını okuyup bülten meta verilerini ve haber bloklarını ayrıştırır.
     """
-    content = file_path.read_text(encoding="utf-8")
+    # NFC: Türkçe karakterlerin tek kod noktasıyla saklanmasını sağlar (NFD arama ve gösterimi bozar).
+    content = unicodedata.normalize("NFC", file_path.read_text(encoding="utf-8-sig"))
 
     # 1. Başlık (# Tipografi Bülteni: Ay Yıl)
     title_match = re.search(r"^#\s+(Tipografi Bülteni:\s*([A-Za-zığüşöçİĞÜŞÖÇ]+)\s+(\d{4}))", content, re.MULTILINE)
@@ -64,8 +75,12 @@ def parse_newsletter_md(file_path: Path):
     if not ay or not yil:
         raise ValueError("Bülten başlığından Ay ve Yıl bilgisi tespit edilemedi (Örn: # Tipografi Bülteni: Ekim 2026).")
 
-    # 2. Kaynak URL
-    url_match = re.search(r"\*\*Kaynak:\*\*\s*<?(https?://[^\s>]+)>?", content)
+    # 2. Kaynak URL ("**Kaynak:** <url>" veya "- Kaynak: [başlık](url)" biçimleri)
+    url_match = re.search(
+        r"(?:\*\*Kaynak:\*\*|^[-*]\s*Kaynak:)\s*(?:\[[^\]]*\]\()?<?(https?://[^\s>)]+)",
+        content,
+        re.MULTILINE,
+    )
     bulten_url = url_match.group(1).strip() if url_match else None
 
     # Standart dosya adı
@@ -87,6 +102,8 @@ def parse_newsletter_md(file_path: Path):
     for i in range(1, len(parts), 2):
         header_raw = parts[i].strip()
         baslik = re.sub(r"^##\s+", "", header_raw).strip()
+        if baslik.lower() in YOK_SAYILAN_BASLIKLAR:
+            continue
         preceding = parts[i - 1].strip()
         body = parts[i + 1].strip() if i + 1 < len(parts) else ""
 
@@ -205,6 +222,10 @@ def main():
     data = parse_newsletter_md(md_path)
     if args.url:
         data["bulten_url"] = args.url
+
+    duz_tirnak = sum(duz_tirnak_sayisi(h["baslik"] + "\n" + h["icerik"]) for h in data["haberler"])
+    if duz_tirnak:
+        print(f"⚠️  {duz_tirnak} adet düz tırnak (' veya \") bulundu. Arşivin geri kalanıyla tutarlı olması için ’ “ ” kullanın.")
 
     print("=" * 60)
     print(f"📰 Bülten Adı : {data['bulten_adi']}")

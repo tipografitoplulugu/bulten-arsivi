@@ -335,8 +335,8 @@
 
   function plainText(markdownText) {
     let text = cleanVisualLines(markdownText);
-    text = text.replace(/!\[([^\]]*)\]\([^)]+\)/g, "$1");
-    text = text.replace(/\[([^\]]+)\]\([^)]+\)/g, "$1");
+    text = text.replace(/!\[([^\]]*)\]\((?:[^()]|\([^()]*\))+\)/g, "$1");
+    text = text.replace(/\[([^\]]+)\]\((?:[^()]|\([^()]*\))+\)/g, "$1");
     text = text.replace(/^\s{0,3}#{1,6}\s*/gm, "");
     text = text.replace(/[*_~`]/g, "");
     text = text.replace(/^\s*[-+>]\s*/gm, "");
@@ -403,35 +403,90 @@
     return t("excerptInLink", {query});
   }
 
+  // Folds text the same way normalizeForMatch does (case, Turkish dotless i and
+  // diacritics) while keeping punctuation, and records where every folded
+  // character came from, so that matches can be mapped back onto the original.
+  function foldWithOffsets(text) {
+    const locale = currentLanguage === "en" ? "en-US" : "tr-TR";
+    let folded = "";
+    const starts = [];
+    const ends = [];
+    let index = 0;
+    for (const ch of text) {
+      let part = ch.toLocaleLowerCase(locale);
+      if (currentLanguage === "tr") part = part.replace(/ı/g, "i");
+      part = part.normalize("NFKD").replace(/[̀-ͯ]/g, "");
+      for (let k = 0; k < part.length; k += 1) {
+        starts.push(index);
+        ends.push(index + ch.length);
+      }
+      folded += part;
+      index += ch.length;
+    }
+    return { folded, starts, ends };
+  }
+
   function highlightedExcerpt(text, query) {
     if (!query) return escapeHtml(text);
-    const words = query.trim().split(/\s+/).filter(Boolean);
-    if (!words.length) return escapeHtml(text);
+    const tokens = normalizeForMatch(query).split(" ").filter(Boolean);
+    if (!tokens.length) return escapeHtml(text);
 
-    // Escape regex characters
-    const escaped = words.map((w) => w.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"));
-    const regex = new RegExp(`(${escaped.join("|")})`, "gi");
+    // Matching ignores case and diacritics, exactly like the search itself, so
+    // "zeka" also marks "zekâ".
+    const { folded, starts, ends } = foldWithOffsets(text);
+    const ranges = [];
+    for (const token of tokens) {
+      let from = 0;
+      while (from <= folded.length - token.length) {
+        const at = folded.indexOf(token, from);
+        if (at < 0) break;
+        ranges.push([starts[at], ends[at + token.length - 1]]);
+        from = at + token.length;
+      }
+    }
+    if (!ranges.length) return escapeHtml(text);
 
-    const parts = text.split(regex);
-    const locale = currentLanguage === "en" ? "en-US" : "tr-TR";
-    return parts
-      .map((part) => {
-        if (words.some((w) => part.toLocaleLowerCase(locale) === w.toLocaleLowerCase(locale))) {
-          return `<mark class="search-hit">${escapeHtml(part)}</mark>`;
-        }
-        return escapeHtml(part);
-      })
-      .join("");
+    ranges.sort((a, b) => a[0] - b[0] || b[1] - a[1]);
+    const merged = [];
+    for (const range of ranges) {
+      const last = merged[merged.length - 1];
+      if (last && range[0] <= last[1]) {
+        last[1] = Math.max(last[1], range[1]);
+      } else {
+        merged.push([range[0], range[1]]);
+      }
+    }
+
+    let html = "";
+    let cursor = 0;
+    for (const [start, end] of merged) {
+      html += escapeHtml(text.slice(cursor, start));
+      html += `<mark class="search-hit">${escapeHtml(text.slice(start, end))}</mark>`;
+      cursor = end;
+    }
+    return html + escapeHtml(text.slice(cursor));
+  }
+
+  // A URL may contain one level of balanced parentheses, e.g. Wikipedia links.
+  const MARKDOWN_LINK_RE = /\[([^\]]+)\]\((https?:\/\/(?:[^\s()]|\([^\s()]*\))+)\)/g;
+
+  function emphasise(html) {
+    return html
+      .replace(/\*\*([^*]+)\*\*/g, "<strong>$1</strong>")
+      .replace(/\*([^*]+)\*/g, "<em>$1</em>");
   }
 
   function formatMarkdownParagraph(md) {
+    // Links are parked behind placeholders so that the emphasis rules never
+    // run over a URL.
+    const parked = [];
     let html = escapeHtml(md);
-    // Link replacement: [text](url)
-    html = html.replace(/\[([^\]]+)\]\((https?:\/\/[^\s)]+)\)/g, '<a href="$2" target="_blank" rel="noopener noreferrer">$1</a>');
-    // Bold: **text**
-    html = html.replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>');
-    // Italic: *text*
-    html = html.replace(/\*([^*]+)\*/g, '<em>$1</em>');
+    html = html.replace(MARKDOWN_LINK_RE, (_, label, href) => {
+      parked.push(`<a href="${href}" target="_blank" rel="noopener noreferrer">${emphasise(label)}</a>`);
+      return `\u0000${parked.length - 1}\u0000`;
+    });
+    html = emphasise(html);
+    html = html.replace(/\u0000(\d+)\u0000/g, (_, index) => parked[Number(index)]);
     return `<p>${html}</p>`;
   }
 

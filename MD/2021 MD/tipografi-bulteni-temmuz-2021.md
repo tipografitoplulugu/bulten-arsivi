@@ -120,7 +120,7 @@ Monotype, [Twitter hesabı üzerinden](https://twitter.com/Monotype/status/14136
 
 *Görsel/Video: [Video Kaynağı](https://www.youtube.com/watch?v=MQfIRbjucos)*
 
-Amsterdam Üniversitesi Allard Pierson Müzesinde grafik tasarım ve tipografi küratörü olarak çalışan tasarım tarihçisi [Mathieu Lommen](https://www.uva.nl/en/profile/l/o/m.m.j.j.p.e.lommen/m.m.j.j.p.e.lommen.html?cb)’nin 1830'ların başlarından yayımlanmaya başlayıp 1960'larda duraklayan litografik harfleme kitapları üzerine [sunumu](https://youtu.be/MQfIRbjucos). 🇬🇧
+Amsterdam Üniversitesi Allard Pierson Müzesinde grafik tasarım ve tipografi küratörü olarak çalışan tasarım tarihçisi [Mathieu Lommen](https://www.uva.nl/en/profile/l/o/m.m.j.j.p.e.lommen/m.m.j.j.p.e.lommen.html?cb)’nin 1830’ların başlarından yayımlanmaya başlayıp 1960’larda duraklayan litografik harfleme kitapları üzerine [sunumu](https://youtu.be/MQfIRbjucos). 🇬🇧
 
 ---
 

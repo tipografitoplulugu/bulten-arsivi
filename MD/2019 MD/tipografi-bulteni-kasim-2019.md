@@ -92,7 +92,7 @@ Apple’ın özel yazıtipi yükleme özelliğini iOS 13 ve iPad OS ile kullanı
 
 *Görsel: © [Universal Sans](https://universalsans.com/)*
 
-Uzun tedarik sürelerini ve yüksek maliyetleri azaltarak geniş bir kişiselleştirme yelpazesine izin veren değişken yazıtipi [Universal Sans](http://geniş bir kişiselleştirme yelpazesine izin veren değişken yazıtipi Universal Sans) duyuruldu. Tasarımcıların doğru yazıyüzünü ararken karşılaştığı zorluklara ve bir proje için ideal olan özel yazıyüzü tasarlamaktan zaman ve bütçe kısıtlamaları nedeniyle vazgeçilmesi gibi problemlere çözüm önerisi olarak [Family Type](https://familytype.co) için *Briton Smith* tarafından geliştirilen Universal Sans, kullanıcılara dört temel eksen üzerinde değişiklik yapabilme ve özelleştirilmiş değişiklikleri anında indirebilme imkânı tanıyor.
+Uzun tedarik sürelerini ve yüksek maliyetleri azaltarak geniş bir kişiselleştirme yelpazesine izin veren değişken yazıtipi [Universal Sans](https://itsnicethat.com/articles/briton-smith-universal-sans-graphic-design-digital-011119) duyuruldu. Tasarımcıların doğru yazıyüzünü ararken karşılaştığı zorluklara ve bir proje için ideal olan özel yazıyüzü tasarlamaktan zaman ve bütçe kısıtlamaları nedeniyle vazgeçilmesi gibi problemlere çözüm önerisi olarak [Family Type](https://familytype.co) için *Briton Smith* tarafından geliştirilen Universal Sans, kullanıcılara dört temel eksen üzerinde değişiklik yapabilme ve özelleştirilmiş değişiklikleri anında indirebilme imkânı tanıyor.
 
 ---
 
@@ -116,7 +116,7 @@ Tipografi konulu kitap, makale, video ve yazılım kaynaklarını derleyen [Side
 
 *Görsel: © Thames & Hudson*
 
-Peter Dawson’ın [Type Directory](http://bit.ly/2NPloIh) başlıklı kitabı, 2019 yılı içerisinde yayımlanan tipografi kitapları arasında yerini aldı. [Thames & Hudson](https://thamesandhudson.com) tarafından yayımlanan ve [Tobias Frere-Jones](https://frerejones.com)’un önsözünü yazdığı kitap, bin 800'den fazla yazıyüzünü sınıflarına göre kategorilendirerek, okurun benzer bir görünüme sahip yazıyüzlerini doğrudan karşılaştırmasını ve yazıyüzü seçim sürecini daha iyi anlamasını kolaylaştırıyor. İçerdiği yazıyüzleri Garamond, Bodoni ve Times gibi klasik yazıyüzlerinden çağdaş Bliss, Gotham ve Meta’ya kadar uzanıyor. Tipografiye yönelik nihai bir görsel ansiklopedi olan [Type Directory](http://bit.ly/2NPloIh), hem tipografi meraklılarına hem de uzmanlara yönelik referans kitap olma özelliği taşıyor.
+Peter Dawson’ın [Type Directory](http://bit.ly/2NPloIh) başlıklı kitabı, 2019 yılı içerisinde yayımlanan tipografi kitapları arasında yerini aldı. [Thames & Hudson](https://thamesandhudson.com) tarafından yayımlanan ve [Tobias Frere-Jones](https://frerejones.com)’un önsözünü yazdığı kitap, bin 800’den fazla yazıyüzünü sınıflarına göre kategorilendirerek, okurun benzer bir görünüme sahip yazıyüzlerini doğrudan karşılaştırmasını ve yazıyüzü seçim sürecini daha iyi anlamasını kolaylaştırıyor. İçerdiği yazıyüzleri Garamond, Bodoni ve Times gibi klasik yazıyüzlerinden çağdaş Bliss, Gotham ve Meta’ya kadar uzanıyor. Tipografiye yönelik nihai bir görsel ansiklopedi olan [Type Directory](http://bit.ly/2NPloIh), hem tipografi meraklılarına hem de uzmanlara yönelik referans kitap olma özelliği taşıyor.
 
 ---
 

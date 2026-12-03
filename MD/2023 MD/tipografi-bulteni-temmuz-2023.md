@@ -162,8 +162,7 @@ Microsoft, yaklaşık 15 yıl boyunca varsayılan yazıyüzü olarak kullandığ
 
 *Görsel: © [Apple](https://developer.apple.com/videos/play/wwdc2022/110381/)*
 
-2022 yılında Apple’ın WWDC etkinliğinde güncellemelerini 
-tanıttığı San Francisco yazıyüzüne ilişkin [detaylı bir sunum](https://developer.apple.com/videos/play/wwdc2022/110381/). 🇬🇧 Yapılan güncelleme ile ağırlıklar ve optik boyutlara ek olarak üç yeni genişlik eklenmiş, SF* Arabic v*e SF* Arabic Rounded a*dlı Arapça sürüm yayımlanmıştı.
+2022 yılında Apple’ın WWDC etkinliğinde güncellemelerini tanıttığı San Francisco yazıyüzüne ilişkin [detaylı bir sunum](https://developer.apple.com/videos/play/wwdc2022/110381/). 🇬🇧 Yapılan güncelleme ile ağırlıklar ve optik boyutlara ek olarak üç yeni genişlik eklenmiş, SF* Arabic v*e SF* Arabic Rounded a*dlı Arapça sürüm yayımlanmıştı.
 
 ---
 

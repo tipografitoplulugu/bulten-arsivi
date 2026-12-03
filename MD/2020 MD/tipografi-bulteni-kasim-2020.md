@@ -140,7 +140,7 @@ Times New Roman’ın nasıl bu kadar popüler hale geldiğiyle ilgili ilginç b
 
 Hamburg’ta 1833 yılında Johann August Genzsch tarafından kurulan ve yaklaşık yüz yıl boyunca bağımsız bir yazı evi olarak faaliyet gösteren Genzsch & Heyse’nın 1908 tarihli anı kitabında yer alan fotoğrafları [yayımlandı](https://www.typografie.info/3/artikel.htm/wissen/einblicke-in-die-schriftgießerei-genzsch-heyse-r459/). 1930 yılında hisselerinin çoğu Bauersche Gießerei, H. Berthold AG ve D. Stempel AG tarafından satın alınan Genzsch & Heyse Yazı Evi, 1963 yılına kadar varlığını sürdürmüştü.
 
-[Dan Raynolds](https://twitter.com/typeoff)’ın [1883'te Genzsch &Heyse çalışanları ](http://www.typeoff.de/2020/04/genzsch-and-heyse-employees-in-1883/)başlıklı yazısı.
+[Dan Raynolds](https://twitter.com/typeoff)’ın [1883’te Genzsch &Heyse çalışanları ](http://www.typeoff.de/2020/04/genzsch-and-heyse-employees-in-1883/)başlıklı yazısı.
 
 Letterform Archive’de bulunan Genzsch & Heyse Yazı Evinin [numuneleri](http://oa.letterformarchive.org/search?searchType=1&searchText=Genzsch%20%26%20Heyse).
 

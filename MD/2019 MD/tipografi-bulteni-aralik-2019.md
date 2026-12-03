@@ -66,7 +66,7 @@ Trinidad ve Tobago’dan [Agyei Archer](https://agyei.design)’in bir yazı tas
 
 ---
 
-## Philipp Neumeyer, 26 Mart 2020'de İstanbul’da!
+## Philipp Neumeyer, 26 Mart 2020’de İstanbul’da!
 
 *Görsel: © [ISType](https://istype.com)*
 

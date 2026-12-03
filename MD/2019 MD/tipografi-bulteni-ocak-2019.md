@@ -114,7 +114,7 @@ Serinin ilk bölümünde [Jamie Neely](http://twitter.com/jamneely), neredeyse h
 
 *Görsel: © myfonts.com*
 
-MyFonts, 2018 yılında en çok satan yirmi beş yeni yazıyüzünü [açıkladı.](http://bit.ly/2RJS8FZ) Ayrıca MyFonts’un verdiği bilgiye göre, yalnız 2018 yılı içerisinde sitelerine 1.790'dan fazla yeni yazı ailesi eklenmiş.
+MyFonts, 2018 yılında en çok satan yirmi beş yeni yazıyüzünü [açıkladı.](http://bit.ly/2RJS8FZ) Ayrıca MyFonts’un verdiği bilgiye göre, yalnız 2018 yılı içerisinde sitelerine 1.790’dan fazla yeni yazı ailesi eklenmiş.
 
 ---
 
@@ -152,7 +152,7 @@ Yves Peters, Neville Brody tarafından 2009 yılında tasarlanan yazıyüzü BF 
 
 ---
 
-## 1960'ların çocuk programında tipo baskı
+## 1960’ların çocuk programında tipo baskı
 
 *Görsel/Video: [[Trumpton — The Bill Poster](https://www.youtube.com/watch?v=SbK5BjsDqn4&)](https://www.youtube.com/watch?v=SbK5BjsDqn4)*
 

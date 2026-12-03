@@ -90,7 +90,7 @@ Monotype’dan bir haber daha var! Monotype ve Adobe Fonts iş birliği yaptığ
 
 *Görsel: © [Future Fonts](https://www.eventbrite.com/e/hypertalks-30-tickets-1318161599829)*
 
-[Future Fonts](https://www.futurefonts.xyz/) tarafından bu yıl üçüncüsü düzenlenen , yazı ve grafik tasarımcılarının kısa konuşmalar yaptığı etkinlik dizisi olan [HyperTalks](https://www.eventbrite.com/e/hypertalks-30-tickets-1318161599829), 9 Mayıs 2025 Cuma günü çevrimiçi olarak düzenlenecek. Etkinliğin konuşmacıları arasında Pauline Fourest, James Edmondson ve Philipp Neumeyer gibi tanınmış isimler yer alıyor.
+[Future Fonts](https://www.futurefonts.xyz/) tarafından bu yıl üçüncüsü düzenlenen, yazı ve grafik tasarımcılarının kısa konuşmalar yaptığı etkinlik dizisi olan [HyperTalks](https://www.eventbrite.com/e/hypertalks-30-tickets-1318161599829), 9 Mayıs 2025 Cuma günü çevrimiçi olarak düzenlenecek. Etkinliğin konuşmacıları arasında Pauline Fourest, James Edmondson ve Philipp Neumeyer gibi tanınmış isimler yer alıyor.
 
 ---
 

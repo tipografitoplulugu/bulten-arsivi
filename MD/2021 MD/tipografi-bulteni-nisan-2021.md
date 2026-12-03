@@ -130,7 +130,7 @@ Amerika Birleşik Devletleri’nin Minnesota eyaletindeki St. Thomas Üniversite
 
 *Görsel: © [typeoff.de](https://www.typeoff.de/database-of-sans-serifs/)*
 
-[Dan Reynolds](https://twitter.com/typeoff), on dokuzuncu yüzyılda Avrupa’da Almanca konuşulan ülkelerde satılan sans-serif yazıyüzleri hakkında bir [veri tabanı](https://www.typeoff.de/database-of-sans-serifs/) hazırlamış. Reynolds’ın 2018 yılında başladığı proje; Avusturya, Bohemya, Almanya ve İsviçre bölgesi ile bugünün Avusturya, Çekya, Almanya ve İsviçre ülkelerini, Polonya’daki Gdańsk ve Rusya’nın Kaliningrad kentini kapsayan bölgedeki yazı evlerinin sunduğu 350'den fazla numuneyi kapsıyor.
+[Dan Reynolds](https://twitter.com/typeoff), on dokuzuncu yüzyılda Avrupa’da Almanca konuşulan ülkelerde satılan sans-serif yazıyüzleri hakkında bir [veri tabanı](https://www.typeoff.de/database-of-sans-serifs/) hazırlamış. Reynolds’ın 2018 yılında başladığı proje; Avusturya, Bohemya, Almanya ve İsviçre bölgesi ile bugünün Avusturya, Çekya, Almanya ve İsviçre ülkelerini, Polonya’daki Gdańsk ve Rusya’nın Kaliningrad kentini kapsayan bölgedeki yazı evlerinin sunduğu 350’den fazla numuneyi kapsıyor.
 
 ---
 

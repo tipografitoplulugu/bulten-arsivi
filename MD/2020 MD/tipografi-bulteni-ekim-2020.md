@@ -86,7 +86,7 @@ Christopher Çolak, 5. İstanbul Bienali’nin görsel kimliğini tasarlayan Por
 
 *Görsel: © [ATypI](https://www.atypi.org/conferences/all-over-2020)*
 
-[ATypI Tipografi Konferansı](https://www.atypi.org/conferences/all-over-2020), 27–31 Ekim 2020 tarihleri arasında çevrimiçi olarak yapılacak. Beş gün boyunca sürecek ve aralarında Türkiye’den *Mehmet Gözetlik*, *Dilek Nur Polat Ünsür*’ün de bulunduğu dünyanın dört bir yanından 100'den fazla konuşmacıyı içeren konferans, biletli olarak izlenebilecek. 🇬🇧
+[ATypI Tipografi Konferansı](https://www.atypi.org/conferences/all-over-2020), 27–31 Ekim 2020 tarihleri arasında çevrimiçi olarak yapılacak. Beş gün boyunca sürecek ve aralarında Türkiye’den *Mehmet Gözetlik*, *Dilek Nur Polat Ünsür*’ün de bulunduğu dünyanın dört bir yanından 100’den fazla konuşmacıyı içeren konferans, biletli olarak izlenebilecek. 🇬🇧
 
 ---
 
@@ -108,7 +108,7 @@ Benguiat’ın vefatının ardından Steven Heller, Benguiat’a duyduğu hayran
 
 ---
 
-## “Yearbook of Type 2021–2022" başvuruları başladı.
+## “Yearbook of Type 2021–2022” başvuruları başladı.
 
 *Görsel: © [Slanted](https://www.slanted.de)*
 
@@ -180,11 +180,11 @@ Adobe Fonts, kütüphanesine iki yüzden fazla yeni font [ekledi](https://blog.a
 
 ---
 
-## Pizza Hut 1960'lardaki logosuna geri dönüyor.
+## Pizza Hut 1960’lardaki logosuna geri dönüyor.
 
 *Görsel: 2014 yılında güncellenen logo (solda) ve 1967–1999 yılları arasında klasik logo (sağda)*
 
-[Simon Walker](https://twitter.com/simon_letters/status/1316395715619442688?s=21), 1960'lardaki klasik logosuna dayanarak Pizza Hut için özel bir font tasarladı. Popüler pizza zinciri, kırmızı renkli düz çatılı klasikleşmiş logoyu 1967 ilâ 1999 yılları arasında kullanmış, logolarını 1999 yılında değiştirme kararı almıştı.
+[Simon Walker](https://twitter.com/simon_letters/status/1316395715619442688?s=21), 1960’lardaki klasik logosuna dayanarak Pizza Hut için özel bir font tasarladı. Popüler pizza zinciri, kırmızı renkli düz çatılı klasikleşmiş logoyu 1967 ilâ 1999 yılları arasında kullanmış, logolarını 1999 yılında değiştirme kararı almıştı.
 
 ---
 

@@ -64,7 +64,7 @@ Monotype’ın değişken yazıtiplerinin sektörde öne çıkmak isteyen markal
 
 *Görsel: © [AIGA Eye on Design](https://eyeondesign.aiga.org/what-is-molecular-typography-and-is-it-having-a-comeback/)*
 
-1950'lerde ortaya çıkan ve harflerin aslında yaşayan organizmalardan oluştuğu fikrine dayanan moleküler tipografiye ilişkin [Emily Gosling](https://twitter.com/nalascarlett)’in [AIGA Eye on Design](https://eyeondesign.aiga.org)’da yayımlanan yazısı: [“Moleküler tipografi nedir ve neden yeniden ortaya çıkmıştır?”](https://eyeondesign.aiga.org/what-is-molecular-typography-and-is-it-having-a-comeback/) 🇬🇧
+1950’lerde ortaya çıkan ve harflerin aslında yaşayan organizmalardan oluştuğu fikrine dayanan moleküler tipografiye ilişkin [Emily Gosling](https://twitter.com/nalascarlett)’in [AIGA Eye on Design](https://eyeondesign.aiga.org)’da yayımlanan yazısı: [“Moleküler tipografi nedir ve neden yeniden ortaya çıkmıştır?”](https://eyeondesign.aiga.org/what-is-molecular-typography-and-is-it-having-a-comeback/) 🇬🇧
 
 ---
 

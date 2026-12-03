@@ -154,7 +154,7 @@ Hollanda’nın Lahey kentinde bulunan Kraliyet Sanat Akademisi (KABK) [Yazı Ta
 
 ---
 
-## ICTVC, 7–9 Temmuz 2022'de düzenlenecek.
+## ICTVC, 7–9 Temmuz 2022’de düzenlenecek.
 
 *Görsel: © [ICTVC](http://ictvc.org/2022/en/)*
 

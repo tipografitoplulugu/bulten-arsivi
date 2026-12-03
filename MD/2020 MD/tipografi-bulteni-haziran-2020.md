@@ -72,11 +72,11 @@ Küresel salgın nedeniyle ertelenen [Typographics Tipografi Festivali](https://
 
 ---
 
-## Kaligrafi sanatçılarımız TRT2'de!
+## Kaligrafi sanatçılarımız TRT2’de!
 
 *Görsel/Video: [Video Kaynağı](https://www.youtube.com/watch?v=i2GPUw7D_DA)*
 
-Hattat [Savaş Çevik](https://www.instagram.com/msavascevik/?hl=tr), kaligrafi sanatçıları [Erhan Olcay](http://www.erhanolcay.com/) ve [Emrah Yücel](https://www.instagram.com/_emrahyucel_/), TRT2'de yayımlanan [Muasır](https://www.youtube.com/watch?v=jdw_GGgHqQM&list=PL0gMcF5aNgrOMKRipElNY_0uH-inkc0VX) programına konuk olmuş.
+Hattat [Savaş Çevik](https://www.instagram.com/msavascevik/?hl=tr), kaligrafi sanatçıları [Erhan Olcay](http://www.erhanolcay.com/) ve [Emrah Yücel](https://www.instagram.com/_emrahyucel_/), TRT2’de yayımlanan [Muasır](https://www.youtube.com/watch?v=jdw_GGgHqQM&list=PL0gMcF5aNgrOMKRipElNY_0uH-inkc0VX) programına konuk olmuş.
 
 ---
 
@@ -108,7 +108,7 @@ Polonya’nın en büyük güzel sanat akademilerinden biri olan [Poznań Sanat 
 
 *Görsel: © [Technical lettering in the 1970s.](https://medium.com/@cinetype/technical-lettering-in-the-1970s-19afaf138805)*
 
-[Michele Patanè](https://twitter.com/cine_type), 1970'lerde mimarlar, tasarımcılar ve mühendisler için üretilen *Tecnostyl Harfleme Seti* üzerine bir [yazı](https://bit.ly/3dhG5X0) kaleme almış.
+[Michele Patanè](https://twitter.com/cine_type), 1970’lerde mimarlar, tasarımcılar ve mühendisler için üretilen *Tecnostyl Harfleme Seti* üzerine bir [yazı](https://bit.ly/3dhG5X0) kaleme almış.
 
 ---
 

@@ -30,7 +30,7 @@ Arjantin’in tipografi dergisi *TipoGráfica*’nın 1987–2007 yılları aras
 
 *Görsel: © [SOTA](https://www.typesociety.org/)*
 
-[The Society of Typographic Aficionados](https://www.typesociety.org)’un 2003 yılından bu yana verdiği [SOTA Tipografi Ödülü’nün bu yıl kazananı](https://www.typesociety.org/typography/2019/) tasarımcı ve tarihçi [Paul Shaw](http://www.paulshawletterdesign.com) oldu. 1980'den bu yana the School of Visual Arts, Parsons ve [Type@Cooper](http://coopertype.org) gibi New York bölgesindeki çeşitli üniversitelerde ve okullarda dersler veren Shaw; *Kolo, Donatello, Bermuda, Old Claude* ve *Stockholm*’un da aralarında bulunduğu on sekiz yazıyüzünün tasarımında yer aldı.
+[The Society of Typographic Aficionados](https://www.typesociety.org)’un 2003 yılından bu yana verdiği [SOTA Tipografi Ödülü’nün bu yıl kazananı](https://www.typesociety.org/typography/2019/) tasarımcı ve tarihçi [Paul Shaw](http://www.paulshawletterdesign.com) oldu. 1980’den bu yana the School of Visual Arts, Parsons ve [Type@Cooper](http://coopertype.org) gibi New York bölgesindeki çeşitli üniversitelerde ve okullarda dersler veren Shaw; *Kolo, Donatello, Bermuda, Old Claude* ve *Stockholm*’un da aralarında bulunduğu on sekiz yazıyüzünün tasarımında yer aldı.
 
 ---
 
@@ -38,7 +38,7 @@ Arjantin’in tipografi dergisi *TipoGráfica*’nın 1987–2007 yılları aras
 
 *Görsel: © [Leon Sans](https://leon-kim.com/)*
 
-2019 yılında [Jongmin Kim](https://cmiscm.com) tarafından kodla hazırlanan geometrik sans-serif yazıtipi [Leon Sans](https://leon-kim.com/), ağırlığı dinamik olarak değiştirmenize ve HTML5'in tuval (canvas) ögesinde (element) özel animasyonlar, efektler veya şekiller oluşturmanıza olanak tanıyor. Her bir noktasının koordinat değerine sahip olduğu Leon Sans’ın [GitHub sayfasından](https://github.com/cmiscm/leonsans) detaylı bilgi edinilebilir.
+2019 yılında [Jongmin Kim](https://cmiscm.com) tarafından kodla hazırlanan geometrik sans-serif yazıtipi [Leon Sans](https://leon-kim.com/), ağırlığı dinamik olarak değiştirmenize ve HTML5’in tuval (canvas) ögesinde (element) özel animasyonlar, efektler veya şekiller oluşturmanıza olanak tanıyor. Her bir noktasının koordinat değerine sahip olduğu Leon Sans’ın [GitHub sayfasından](https://github.com/cmiscm/leonsans) detaylı bilgi edinilebilir.
 
 ---
 
@@ -88,7 +88,7 @@ Johanna Biľak, Peter Biľak ve Nikola Djurek tarafından kurulan yazı tasarım
 
 *Görsel: © [Adobe.](https://helpx.adobe.com/photoshop/kb/announcement-end-of-support-postscript-type-1-fonts.html)*
 
-Adobe, 2021 yılında Yazı 1 (*İng.* Type 1) font destediğini durduracağını [açıkladı](https://adobe.ly/2kbCCDY). Böylece [Yazı 1](https://www.prepressure.com/fonts/basics/type1) biçimindeki fontlar artık Photoshop’un yazı menüsünde listelenmeyecek. [PostScript](https://en.wikipedia.org/wiki/PostScript) ve [Apple LaserWriter](https://en.wikipedia.org/wiki/LaserWriter) ile birlikte 1984 yılında piyasaya sunulan font biçimi Yazı 1, 2000 yılında yerini Yazı 1'in tüm avantajlarını koruyan, platformlar arası uyumluluk ve karmaşık tipografik özellikleri sunan açık-yazı ([opentype](https://en.wikipedia.org/wiki/OpenType)) fontlara bırakmıştı.
+Adobe, 2021 yılında Yazı 1 (*İng.* Type 1) font destediğini durduracağını [açıkladı](https://adobe.ly/2kbCCDY). Böylece [Yazı 1](https://www.prepressure.com/fonts/basics/type1) biçimindeki fontlar artık Photoshop’un yazı menüsünde listelenmeyecek. [PostScript](https://en.wikipedia.org/wiki/PostScript) ve [Apple LaserWriter](https://en.wikipedia.org/wiki/LaserWriter) ile birlikte 1984 yılında piyasaya sunulan font biçimi Yazı 1, 2000 yılında yerini Yazı 1’in tüm avantajlarını koruyan, platformlar arası uyumluluk ve karmaşık tipografik özellikleri sunan açık-yazı ([opentype](https://en.wikipedia.org/wiki/OpenType)) fontlara bırakmıştı.
 
 ---
 
@@ -136,9 +136,9 @@ Fransız tasarım stüdyosu [Violaine & Jérémy](https://vj-type.com), ekrana y
 
 *Görsel: © [Typeroom](http://www.typeroom.eu/article/memoriam-wim-crouwel-1928-2019?fbclid=IwAR1TGuxBQJaDFhM4s47DcaxnKt3312eKYfzn8LRUfaG0y6NFtyMBl5UKp_4)*
 
-İkonik grafik tasarımcı ve tipograf [Wim Crouwel](http://www.iconofgraphics.com/Wim-Crouwel/), 90 yaşında anavatanı Amsterdam'da [hayata veda etti.](http://bit.ly/2mmK67G)
+İkonik grafik tasarımcı ve tipograf [Wim Crouwel](http://www.iconofgraphics.com/Wim-Crouwel/), 90 yaşında anavatanı Amsterdam’da [hayata veda etti.](http://bit.ly/2mmK67G)
 
-1928 yılında Hollanda'da doğan Crouwel, 1947–1949 yılları arasında, Hollanda Groningen'deki Academie Minerva'da okudu. Kariyerine 1955 yılında Kho Liang Ie ile birlikte sergi, grafik ve ürün tasarlayarak başladı. 1963 yılında tasarım stüdyosu [Total Design](https://www.totaldesign.com)'ın kurucularından biri oldu. 1967 yılında New Alphabet adlı yazıyüzünü tasarladı. 1970 yılında Osaka'da Expo'70 için Hollanda pavyonunu tasarladı. Grafik tasarımcılığına ek olarak, eğitim alanında da aktif olarak çalıştı. Crouwel'in çalışmaları, özellikle [Uluslararası Tipografik Stil](https://en.wikipedia.org/wiki/International_Typographic_Style)'de ızgara tabanlı düzen ve tipografi kullanımıyla tanınmaktadır.
+1928 yılında Hollanda’da doğan Crouwel, 1947–1949 yılları arasında, Hollanda Groningen’deki Academie Minerva’da okudu. Kariyerine 1955 yılında Kho Liang Ie ile birlikte sergi, grafik ve ürün tasarlayarak başladı. 1963 yılında tasarım stüdyosu [Total Design](https://www.totaldesign.com)’ın kurucularından biri oldu. 1967 yılında New Alphabet adlı yazıyüzünü tasarladı. 1970 yılında Osaka’da Expo’70 için Hollanda pavyonunu tasarladı. Grafik tasarımcılığına ek olarak, eğitim alanında da aktif olarak çalıştı. Crouwel’in çalışmaları, özellikle [Uluslararası Tipografik Stil](https://en.wikipedia.org/wiki/International_Typographic_Style)’de ızgara tabanlı düzen ve tipografi kullanımıyla tanınmaktadır.
 
 ---
 

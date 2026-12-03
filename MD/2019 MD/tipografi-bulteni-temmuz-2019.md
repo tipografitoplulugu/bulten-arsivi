@@ -90,7 +90,7 @@ IKEA, *dünyanın en konforlu yazıyüzü* sloganıyla açık font lisanslı (AF
 
 *Görsel: © [borna.co.uk](https://borna.co.uk/lalezar.html)*
 
-Londra’da yaşayan İranlı yazı tasarımcısı [Borna Izadpanah](https://borna.co.uk)’ın (@BornaIz) 1960 ve 1970'lerde İran’da film sektöründe ortaya çıkan [FilmFarsi](https://en.wikipedia.org/wiki/Filmfarsi) türünden ilhamla tasarladığı [Lalezar](http://bit.ly/2NO0sni), bu tarzdaki çekici nitelikleri canlandırıyor ve onları ekrana yönelik Arapça-Latince dil desteği bulunan modern yazıtipine dönüştürüyor. 2017 yılında [TDC Tipografi Mükemmellik Ödülü](https://www.tdc.org/competitions/typeface-design-2017/) ve 2016 yılında [Granshan Yazı Tasarımı Yarışması](https://www.granshan.com/competition-2016-–-winners) İkincilik Ödülü alan açık font lisanslı Lalezar, [Google Fonts](https://fonts.google.com/specimen/Lalezar?subset=arabic&sort=popularity) üzerinden kullanılabilir.
+Londra’da yaşayan İranlı yazı tasarımcısı [Borna Izadpanah](https://borna.co.uk)’ın (@BornaIz) 1960 ve 1970’lerde İran’da film sektöründe ortaya çıkan [FilmFarsi](https://en.wikipedia.org/wiki/Filmfarsi) türünden ilhamla tasarladığı [Lalezar](http://bit.ly/2NO0sni), bu tarzdaki çekici nitelikleri canlandırıyor ve onları ekrana yönelik Arapça-Latince dil desteği bulunan modern yazıtipine dönüştürüyor. 2017 yılında [TDC Tipografi Mükemmellik Ödülü](https://www.tdc.org/competitions/typeface-design-2017/) ve 2016 yılında [Granshan Yazı Tasarımı Yarışması](https://www.granshan.com/competition-2016-–-winners) İkincilik Ödülü alan açık font lisanslı Lalezar, [Google Fonts](https://fonts.google.com/specimen/Lalezar?subset=arabic&sort=popularity) üzerinden kullanılabilir.
 
 ---
 
