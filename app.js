@@ -36,6 +36,15 @@
       next: "Sonraki →",
       pagination: "Sayfalama",
       footer: "Alt bilgi",
+      footerBrandDesc: "Türkçe Tipografi Topluluğu tarafından 2019’dan bu yana yayımlanan aylık Tipografi Bülteni’nin tam metin aranabilir dijital arşivi.",
+      footerContactText: "Görüş, öneri ve düzeltme talepleri için bize ulaşın",
+      footerProjectsLabel: "Diğer projeler",
+      footerProjectsTitle: "DİĞER PROJELER",
+      footerProjectGlossary: "Tipografi Sözlüğü",
+      footerProjectDirectory: "Yazı Tasarımcıları Dizini",
+      footerCommunityLabel: "Topluluk bağlantıları",
+      footerCommunityTitle: "TOPLULUK",
+      footerSocialLabel: "Sosyal medya bağlantıları",
       subscribe: "Bültene Abone Ol",
       licensePrefix: "© 2019–2026 Türkçe Tipografi Topluluğu. ",
       licenseLinkText: "CC BY-NC 4.0",
@@ -90,6 +99,15 @@
       next: "Next →",
       pagination: "Pagination",
       footer: "Footer",
+      footerBrandDesc: "A full-text searchable digital archive of the monthly Typography Newsletter published by the Turkish Typography Society since 2019.",
+      footerContactText: "Contact us with feedback, suggestions, or corrections",
+      footerProjectsLabel: "Other projects",
+      footerProjectsTitle: "OTHER PROJECTS",
+      footerProjectGlossary: "Typography Glossary",
+      footerProjectDirectory: "Type Designers Directory",
+      footerCommunityLabel: "Community links",
+      footerCommunityTitle: "COMMUNITY",
+      footerSocialLabel: "Social media links",
       subscribe: "Subscribe to the newsletter",
       licensePrefix: "© 2019–2026 Turkish Typography Society. ",
       licenseLinkText: "CC BY-NC 4.0",
@@ -219,6 +237,13 @@
     setText("distribution-summary", "distribution");
     setText("prev-page-btn", "previous");
     setText("next-page-btn", "next");
+    setText("footer-brand-title", "heroTitle");
+    setText("footer-brand-desc", "footerBrandDesc");
+    setText("footer-contact-text", "footerContactText");
+    setText("footer-projects-title", "footerProjectsTitle");
+    setText("footer-project-glossary", "footerProjectGlossary");
+    setText("footer-project-directory", "footerProjectDirectory");
+    setText("footer-community-title", "footerCommunityTitle");
     setText("subscribe-link", "subscribe");
     setText("footer-license-prefix", "licensePrefix");
     const licenseLink = document.getElementById("footer-license-link");
@@ -227,6 +252,13 @@
       licenseLink.href = t("licenseUrl");
       licenseLink.setAttribute("rel", "license noopener noreferrer");
     }
+
+    const footerProjectsNav = document.getElementById("footer-projects-nav");
+    if (footerProjectsNav) footerProjectsNav.setAttribute("aria-label", t("footerProjectsLabel"));
+    const footerCommunityNav = document.getElementById("footer-community-nav");
+    if (footerCommunityNav) footerCommunityNav.setAttribute("aria-label", t("footerCommunityLabel"));
+    const footerSocial = document.getElementById("footer-social");
+    if (footerSocial) footerSocial.setAttribute("aria-label", t("footerSocialLabel"));
 
     const logo = document.querySelector(".brand-logo");
     if (logo) logo.alt = t("logoAlt");
