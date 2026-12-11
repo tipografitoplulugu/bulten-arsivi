@@ -37,10 +37,9 @@
       pagination: "Sayfalama",
       footer: "Alt bilgi",
       subscribe: "Bültene Abone Ol",
-      licensePrefix: "© 2019–2026 Türkçe Tipografi Topluluğu. Bülten metinleri ",
+      licensePrefix: "© 2019–2026 Türkçe Tipografi Topluluğu. ",
       licenseLinkText: "CC BY-NC 4.0",
       licenseUrl: "https://creativecommons.org/licenses/by-nc/4.0/deed.tr",
-      licenseSuffix: " ile lisanslanmıştır; görseller ve diğer üçüncü taraf unsurları kapsam dışıdır.",
       languageNote: "İngilizce özetler seçili sayılar için sunuluyor. Bültenin tamamı Türkçe yayımlanıyor.",
       themeDark: "Koyu moda geç",
       themeLight: "Açık moda geç",
@@ -92,10 +91,9 @@
       pagination: "Pagination",
       footer: "Footer",
       subscribe: "Subscribe to the newsletter",
-      licensePrefix: "© 2019–2026 Turkish Typography Society. Newsletter texts are licensed under ",
+      licensePrefix: "© 2019–2026 Turkish Typography Society. ",
       licenseLinkText: "CC BY-NC 4.0",
       licenseUrl: "https://creativecommons.org/licenses/by-nc/4.0/",
-      licenseSuffix: "; images and other third-party material are excluded.",
       languageNote: "English translations are available for the archive. Original Turkish issues are linked.",
       themeDark: "Switch to dark mode",
       themeLight: "Switch to light mode",
@@ -224,7 +222,6 @@
     setText("footer-name", "brand");
     setText("subscribe-link", "subscribe");
     setText("footer-license-prefix", "licensePrefix");
-    setText("footer-license-suffix", "licenseSuffix");
     const licenseLink = document.getElementById("footer-license-link");
     if (licenseLink) {
       licenseLink.textContent = t("licenseLinkText");
