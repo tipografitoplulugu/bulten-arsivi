@@ -219,7 +219,6 @@
     setText("distribution-summary", "distribution");
     setText("prev-page-btn", "previous");
     setText("next-page-btn", "next");
-    setText("footer-name", "brand");
     setText("subscribe-link", "subscribe");
     setText("footer-license-prefix", "licensePrefix");
     const licenseLink = document.getElementById("footer-license-link");
