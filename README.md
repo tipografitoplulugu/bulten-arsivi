@@ -1,7 +1,6 @@
 # 🔤 Tipografi Bülteni — Arşiv ve Arama Motoru
 
 [![GitHub Pages](https://img.shields.io/badge/Canlı%20Site-GitHub%20Pages-success?style=flat&logo=github)](https://tipografitoplulugu.github.io/bulten-arsivi/)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
 [Türkçe Tipografi Topluluğu](https://tipografi.substack.com) tarafından 2019 yılından bu yana düzenli olarak yayımlanan aylık bültenlerin tam metin aranabilir dijital arşivi ve bilgi tabanı.
 
@@ -38,3 +37,9 @@ X: [@tipografi](https://x.com/tipografi)
 Instagram: [@tipografitoplulugu](https://www.instagram.com/tipografitoplulugu)
 
 YouTube: [@tipografi](https://www.youtube.com/@tipografi)
+
+---
+
+## Lisans
+
+Tipografi Bülteni'nin özgün metinleri ve İngilizce çevirileri [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/deed.tr) ile lisanslanmıştır; görseller, diğer üçüncü taraf unsurları ve sitenin kaynak kodu kapsam dışıdır. Ayrıntılar için [LICENSE.md](LICENSE.md) dosyasına bakın.
