@@ -87,9 +87,9 @@ body {
 }
 
 .archive-container {
-  max-width: 1120px;
+  max-width: 1240px;
   margin: 0 auto;
-  padding: 2.2rem 2.25rem 5rem;
+  padding: 32px 32px 5rem;
 }
 
 /* Headers & Typography */
@@ -337,7 +337,7 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
 }
 
 .hero-copy {
-  max-width: 690px;
+  max-width: 68ch;
   padding-bottom: 2.6rem;
   color: var(--muted);
   font-size: 1.08rem;
@@ -692,6 +692,11 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
   line-height: 1.72;
 }
 
+.result-excerpt,
+.card-expander-body p {
+  max-width: 68ch;
+}
+
 mark.search-hit {
   border-radius: 3px;
   background: var(--accent-soft);
@@ -722,7 +727,7 @@ mark.search-hit {
 }
 
 .issue-content {
-  max-width: 760px;
+  max-width: min(72ch, 760px);
   margin: 1.5rem auto 2.5rem;
 }
 
@@ -1135,7 +1140,7 @@ mark.search-hit {
 /* Responsive Media Queries */
 @media (max-width: 760px) {
   .archive-container {
-    padding: 1.15rem 1rem 3rem;
+    padding-bottom: 3rem;
   }
 
   .hero-copy {
@@ -1218,6 +1223,11 @@ mark.search-hit {
 }
 
 @media (max-width: 480px) {
+  .archive-container {
+    padding-top: 20px;
+    padding-inline: 16px;
+  }
+
   #hero-title {
     font-size: 2.05rem;
   }
