@@ -104,11 +104,12 @@ h1, h2, h3, h4 {
   -webkit-font-feature-settings: "liga" 1, "dlig" 1, "locl" 0;
 }
 
-h1 {
-  font-size: clamp(2.8rem, 6vw, 5.25rem);
-  line-height: 1.02;
-  margin: .4rem 0 .8rem;
+#hero-title {
+  font-size: clamp(2.5rem, 4.6vw, 3.85rem);
+  line-height: 1.04;
+  margin: 0 0 .9rem;
   letter-spacing: normal;
+  text-wrap: balance;
 }
 
 h2 {
@@ -727,7 +728,9 @@ mark.search-hit {
 
 .issue-content h1 {
   font-size: clamp(2.5rem, 6vw, 4.5rem);
-  margin-bottom: 1.5rem;
+  line-height: 1.02;
+  margin: .4rem 0 1.5rem;
+  letter-spacing: normal;
 }
 
 .issue-content h2 {
@@ -1135,10 +1138,6 @@ mark.search-hit {
     padding: 1.15rem 1rem 3rem;
   }
 
-  h1 {
-    font-size: clamp(2.45rem, 11vw, 3.6rem);
-  }
-
   .hero-copy {
     font-size: 1rem;
   }
@@ -1219,6 +1218,10 @@ mark.search-hit {
 }
 
 @media (max-width: 480px) {
+  #hero-title {
+    font-size: 2.05rem;
+  }
+
   .footer-main {
     grid-template-columns: 1fr;
     gap: 1.5rem;
