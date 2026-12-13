@@ -3,10 +3,10 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <base href="../">
+  <meta name="theme-color" content="#F7F8F5">
   <title id="document-title">Typography Newsletter Archive</title>
   <meta id="document-description" name="description" content="Explore the Turkish Typography Society’s monthly archive, published since 2019, covering notable developments in typography in Türkiye and around the world.">
-  <link rel="icon" type="image/png" href="logo.png">
+  <link rel="icon" type="image/png" href="../logo.png">
   <link rel="alternate" hreflang="tr" href="https://tipografitoplulugu.github.io/bulten-arsivi/">
   <link rel="alternate" hreflang="en" href="https://tipografitoplulugu.github.io/bulten-arsivi/en/">
   <link rel="alternate" hreflang="x-default" href="https://tipografitoplulugu.github.io/bulten-arsivi/">
@@ -36,68 +36,75 @@
   <!-- Preconnect Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Mono:ital,wght@0,300;0,400;0,500;1,400&family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700&display=swap">
-  <link rel="stylesheet" href="style.css">
-
-  <!-- Instant Theme Setup to prevent FOUC -->
   <script>
-    (() => {
-      const savedTheme = localStorage.getItem('tipografi-archive-theme');
-      const urlParams = new URLSearchParams(window.location.search);
-      const language = /\/en(?:\/|$)/.test(window.location.pathname) ? 'en' : 'tr';
-      document.documentElement.lang = language;
-      const queryTheme = urlParams.get('theme');
-      const systemTheme = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
-      const theme = queryTheme === 'dark' || queryTheme === 'light' ? queryTheme : (savedTheme || systemTheme);
-      document.documentElement.setAttribute('data-theme', theme);
-      const syncThemeToggle = () => {
-        const btn = document.getElementById('theme-toggle');
-        if (!btn) return;
-        const isDark = document.documentElement.getAttribute('data-theme') === 'dark';
-        const label = language === 'en'
-          ? (isDark ? 'Switch to light mode' : 'Switch to dark mode')
-          : (isDark ? 'Açık moda geç' : 'Koyu moda geç');
-        btn.setAttribute('aria-label', label);
-        btn.setAttribute('title', label);
-      };
-      syncThemeToggle();
-      document.addEventListener('DOMContentLoaded', syncThemeToggle, { once: true });
+    (function () {
+      var theme = new URLSearchParams(window.location.search).get('theme');
+      if (theme !== 'dark' && theme !== 'light') {
+        try {
+          theme = localStorage.getItem('ttt-theme');
+          if (theme !== 'dark' && theme !== 'light') {
+            theme = localStorage.getItem('tipografi-archive-theme');
+          }
+        } catch (e) {}
+      }
+      if (theme !== 'dark' && theme !== 'light') {
+        theme = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+      }
+      if (theme === 'dark') {
+        document.documentElement.dataset.theme = 'dark';
+        var tc = document.querySelector('meta[name="theme-color"]');
+        if (tc) tc.setAttribute('content', '#121212');
+      }
     })();
   </script>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Mono:ital,wght@0,300;0,400;0,500;1,400&family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="../style.css">
 </head>
 <body>
+  <div class="skip-links">
+    <a class="skip-link" href="#main-content">Skip to content</a>
+    <a class="skip-link" href="#search-input">Skip to search</a>
+  </div>
+
   <div class="archive-container">
-    <!-- Brand Header -->
-    <header class="archive-brand-header">
-      <div class="brand-identity">
-        <img class="brand-logo" src="logo.png" alt="Turkish Typography Society logo" width="48" height="48">
-        <div>
-          <div class="brand-name">Turkish Typography Society</div>
+    <header class="site-header">
+      <div class="site-header__top">
+        <a class="site-header__brand" href="./" aria-label="Turkish Typography Society, Newsletter Archive home">
+          <img class="site-header__logo" src="../logo.png" width="36" height="36" alt="">
+          <span>Turkish Typography Society</span>
+        </a>
+        <div class="site-header__controls">
+          <nav class="language-toggle" aria-label="Language">
+            <a id="language-tr" href="../" lang="tr" hreflang="tr">TR</a>
+            <a id="language-en" href="./" lang="en" hreflang="en" aria-current="page">EN</a>
+          </nav>
+          <button
+            id="theme-toggle"
+            class="site-header__theme"
+            type="button"
+            aria-label="Switch to dark mode"
+            aria-pressed="false"
+            title="Switch theme"
+          >
+            <svg class="icon-moon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+            </svg>
+            <svg class="icon-sun" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="4"></circle>
+              <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+            </svg>
+          </button>
         </div>
       </div>
-
-      <nav class="brand-links" aria-label="Publication and community links">
-        <a id="directory-link" href="https://tipografitoplulugu.github.io/turkish-type-index/" target="_self">Index</a>
-        <span aria-hidden="true">·</span>
-        <a href="https://tipografi.substack.com/" target="_blank" rel="noopener noreferrer">Substack</a>
-        <span aria-hidden="true">·</span>
-        <a href="https://medium.com/tipografi" target="_blank" rel="noopener noreferrer">Medium</a>
+      <nav class="site-header__projects" aria-label="Projects">
+        <a id="directory-link" class="site-header__project" href="https://tipografitoplulugu.github.io/turkish-type-index/">Index</a>
+        <a class="site-header__project" href="./" aria-current="page">Newsletter Archive</a>
+        <a class="site-header__project" href="https://tipografitoplulugu.github.io/sozluk/" hreflang="tr" aria-label="Glossary (in Turkish)">Glossary</a>
       </nav>
-
-      <nav class="language-toggle" aria-label="Language">
-        <a id="language-tr" href="./" lang="tr">TR</a>
-        <a id="language-en" href="./en/" lang="en">EN</a>
-      </nav>
-
-      <button id="theme-toggle" class="theme-toggle-btn" type="button" aria-label="Switch to dark mode" title="Switch to dark mode">
-        <svg id="theme-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></svg>
-      </button>
     </header>
 
-    <hr class="hero-rule">
-
     <!-- Hero Section -->
-    <main>
+    <main id="main-content" tabindex="-1">
       <h1 id="hero-title">Typography Newsletter Archive</h1>
       <div class="hero-copy" id="hero-copy">
         Since 2019, we have brought together notable developments in typography in Türkiye and around the world in a monthly newsletter. Search English summaries by keyword and explore the archive.
@@ -211,6 +218,7 @@
           <p class="footer-col-title" id="footer-community-title">COMMUNITY</p>
           <ul class="footer-link-list">
             <li><a href="https://tipografi.substack.com/" target="_blank" rel="noopener noreferrer"><span id="subscribe-link">Subscribe to the newsletter</span> <span class="footer-ext-arrow" aria-hidden="true">↗</span></a></li>
+            <li><a href="https://medium.com/tipografi" target="_blank" rel="noopener noreferrer">Medium <span class="footer-ext-arrow" aria-hidden="true">↗</span></a></li>
             <li><a href="https://github.com/tipografitoplulugu/bulten-arsivi" target="_blank" rel="noopener noreferrer">GitHub <span class="footer-ext-arrow" aria-hidden="true">↗</span></a></li>
           </ul>
         </nav>
@@ -242,6 +250,6 @@
     </footer>
   </div>
 
-  <script src="app.js"></script>
+  <script src="../app.js"></script>
 </body>
 </html>

@@ -7,16 +7,13 @@
   "use strict";
 
   const PAGE_SIZE = 20;
-  const THEME_STORAGE_KEY = "tipografi-archive-theme";
+  const THEME_STORAGE_KEY = "ttt-theme";
+  const archiveRoot = new URL("./", document.currentScript.src);
   const STRINGS = {
     tr: {
       pageTitle: "Tipografi Bülteni Arşivi",
       metaDescription: "2019’dan bu yana her ay yayımladığımız Tipografi Bülteni arşivi. Türkiye’de ve dünyada tipografi alanında öne çıkan gelişmeler.",
-      language: "Dil seçimi",
-      publications: "Yayın ve topluluk bağlantıları",
       directory: "Dizin",
-      logoAlt: "Türkçe Tipografi Topluluğu logosu",
-      brand: "Türkçe Tipografi Topluluğu",
       heroTitle: "Tipografi Bülteni Arşivi",
       heroCopy: "2019’dan bu yana her ay yayımladığımız bültenlerde, Türkiye’de ve dünyada tipografi alanında öne çıkan gelişmeleri bir araya getiriyoruz. Anahtar kelimelerle arama yapabilir, yeni sayılar eklendikçe büyüyen arşivimizi keşfedebilirsiniz.",
       issuesLabel: "YAYIMLANAN SAYI",
@@ -50,8 +47,8 @@
       licenseLinkText: "CC BY-NC 4.0",
       licenseUrl: "https://creativecommons.org/licenses/by-nc/4.0/deed.tr",
       languageNote: "İngilizce özetler seçili sayılar için sunuluyor. Bültenin tamamı Türkçe yayımlanıyor.",
-      themeDark: "Koyu moda geç",
-      themeLight: "Açık moda geç",
+      themeDark: "Koyu temaya geç",
+      themeLight: "Açık temaya geç",
       loading: "Arşiv verileri yükleniyor…",
       loadError: "Arşiv verileri yüklenemedi. Lütfen internet bağlantınızı kontrol edip sayfayı yenileyin.",
       noResults: "“{query}” ifadesiyle{year} eşleşen bir gelişme bulunamadı. Yazımı kontrol edin veya daha kısa bir arama deneyin.",
@@ -75,11 +72,7 @@
     en: {
       pageTitle: "Typography Newsletter Archive",
       metaDescription: "Explore the Turkish Typography Society’s monthly archive, published since 2019, covering notable developments in typography in Türkiye and around the world.",
-      language: "Language",
-      publications: "Publication and community links",
       directory: "Index",
-      logoAlt: "Turkish Typography Society logo",
-      brand: "Turkish Typography Society",
       heroTitle: "Typography Newsletter Archive",
       heroCopy: "Since 2019, we have brought together notable developments in typography in Türkiye and around the world in a monthly newsletter. Search English summaries by keyword and explore the archive.",
       issuesLabel: "ISSUES PUBLISHED",
@@ -139,12 +132,9 @@
     },
   };
 
-  let currentLanguage = /\/en(?:\/|$)/.test(window.location.pathname) ? "en" : "tr";
+  const currentLanguage = document.documentElement.lang;
   let englishTranslations = {};
   let translationsLoaded = false;
-
-  const SUN_SVG = `<circle cx="12" cy="12" r="3.5"/><path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"/>`;
-  const MOON_SVG = `<path d="M20.1 15.2A8.4 8.4 0 0 1 8.8 3.9 8.5 8.5 0 1 0 20.1 15.2Z"/>`;
 
   // State
   let archiveData = [];
@@ -157,7 +147,6 @@
 
   // Elements
   const themeToggleBtn = document.getElementById("theme-toggle");
-  const themeIcon = document.getElementById("theme-icon");
   const searchInput = document.getElementById("search-input");
   const searchClearBtn = document.getElementById("search-clear-btn");
   const yearSelect = document.getElementById("year-select");
@@ -202,7 +191,7 @@
 
   function englishIssueUrl(item) {
     const monthNumber = Object.keys(STRINGS.tr.months).indexOf(item.ay) + 1;
-    const url = new URL("en/issue.html", document.baseURI);
+    const url = new URL("en/issue.html", archiveRoot);
     url.searchParams.set("year", String(item.yil));
     url.searchParams.set("month", String(monthNumber));
     return url.toString();
@@ -219,7 +208,6 @@
   }
 
   function applyLanguage() {
-    document.documentElement.lang = currentLanguage;
     document.title = t("pageTitle");
     const description = document.getElementById("document-description");
     if (description) description.setAttribute("content", t("metaDescription"));
@@ -260,14 +248,7 @@
     const footerSocial = document.getElementById("footer-social");
     if (footerSocial) footerSocial.setAttribute("aria-label", t("footerSocialLabel"));
 
-    const logo = document.querySelector(".brand-logo");
-    if (logo) logo.alt = t("logoAlt");
-    const brand = document.querySelector(".brand-name");
-    if (brand) brand.textContent = t("brand");
-    const brandLinks = document.querySelector(".brand-links");
-    if (brandLinks) brandLinks.setAttribute("aria-label", t("publications"));
     setText("directory-link", "directory");
-    if (languageToggle) languageToggle.setAttribute("aria-label", t("language"));
     const footer = document.querySelector(".archive-footer");
     if (footer) footer.setAttribute("aria-label", t("footer"));
     const pagination = document.getElementById("pagination-container");
@@ -283,17 +264,6 @@
     document.querySelectorAll(".topic-btn").forEach((button, index) => {
       button.textContent = STRINGS[currentLanguage].topicNames[index] || button.dataset.topic;
     });
-
-    const trLink = document.getElementById("language-tr");
-    const enLink = document.getElementById("language-en");
-    if (trLink) {
-      trLink.classList.toggle("active", currentLanguage === "tr");
-      if (currentLanguage === "tr") trLink.setAttribute("aria-current", "page"); else trLink.removeAttribute("aria-current");
-    }
-    if (enLink) {
-      enLink.classList.toggle("active", currentLanguage === "en");
-      if (currentLanguage === "en") enLink.setAttribute("aria-current", "page"); else enLink.removeAttribute("aria-current");
-    }
 
     if (languageNote) {
       const translatedIssueRecords = Object.keys(englishTranslations).map((id) => {
@@ -319,7 +289,6 @@
       }
     }
 
-    updateThemeUI(getActiveTheme());
     if (archiveStats.total_issues && statIssues) statIssues.textContent = formatNumber(archiveStats.total_issues);
     if (archiveStats.total_articles && statArticles) statArticles.textContent = formatNumber(archiveStats.total_articles);
     if (archiveStats.min_year && archiveStats.max_year && statRange) statRange.textContent = `${archiveStats.min_year}–${archiveStats.max_year}`;
@@ -487,29 +456,35 @@
     return document.documentElement.getAttribute("data-theme") || "light";
   }
 
-  function updateThemeUI(theme) {
-    document.documentElement.setAttribute("data-theme", theme);
-    if (themeIcon) {
-      themeIcon.innerHTML = theme === "dark" ? SUN_SVG : MOON_SVG;
-    }
+  function syncThemeUI() {
+    const isDark = getActiveTheme() === "dark";
     if (themeToggleBtn) {
-      const label = theme === "dark" ? t("themeLight") : t("themeDark");
+      const label = isDark ? t("themeLight") : t("themeDark");
+      themeToggleBtn.setAttribute("aria-pressed", String(isDark));
       themeToggleBtn.setAttribute("aria-label", label);
       themeToggleBtn.setAttribute("title", label);
     }
+    const themeMeta = document.querySelector('meta[name="theme-color"]');
+    if (themeMeta) themeMeta.content = isDark ? "#121212" : "#F7F8F5";
   }
 
   function toggleTheme() {
-    const current = getActiveTheme();
-    const next = current === "dark" ? "light" : "dark";
-    updateThemeUI(next);
+    const next = getActiveTheme() === "dark" ? "light" : "dark";
+    if (next === "dark") {
+      document.documentElement.dataset.theme = "dark";
+    } else {
+      delete document.documentElement.dataset.theme;
+    }
     try {
       localStorage.setItem(THEME_STORAGE_KEY, next);
     } catch (_) {}
 
     const url = new URL(window.location.href);
-    url.searchParams.set("theme", next);
-    window.history.replaceState({}, "", url.toString());
+    if (url.searchParams.has("theme")) {
+      url.searchParams.delete("theme");
+      window.history.replaceState(window.history.state, "", url);
+    }
+    syncThemeUI();
 
     // Redraw chart if open so colors match theme
     if (currentResults.length > 0) {
@@ -841,19 +816,15 @@
     if (languageToggle) {
       languageToggle.addEventListener("click", (event) => {
         const link = event.target.closest("a[id^='language-']");
-        if (!link) return;
+        if (!link || event.defaultPrevented || event.button !== 0 ||
+            event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
         event.preventDefault();
-        const nextLanguage = link.id === "language-en" ? "en" : "tr";
-        const currentUrl = new URL(window.location.href);
-        let rootPath = currentUrl.pathname;
-        if (/(^|\/)en(?:\/|$)/.test(rootPath)) rootPath = rootPath.replace(/en(?:\/index\.html)?\/?$/, "");
-        if (!rootPath.endsWith("/")) rootPath += "/";
-        const url = new URL(`${rootPath}${nextLanguage === "en" ? "en/" : ""}`, currentUrl.origin);
+        const url = new URL(link.href);
         const query = searchInput.value.trim();
         if (query) url.searchParams.set("q", query);
         const year = yearSelect.value;
         if (year && year !== "Tümü") url.searchParams.set("yil", year);
-        const theme = currentUrl.searchParams.get("theme");
+        const theme = new URLSearchParams(window.location.search).get("theme");
         if (theme) url.searchParams.set("theme", theme);
         window.location.assign(url.toString());
       });
@@ -925,9 +896,9 @@
     try {
       statusContainer.innerHTML = `<div class="app-status">${escapeHtml(t("loading"))}</div>`;
       const [response, translationsResponse, issueManifestResponse] = await Promise.all([
-        fetch("arsiv.json"),
-        fetch("arsiv-en.json"),
-        fetch("issues-en.json").catch(() => null),
+        fetch(new URL("arsiv.json", archiveRoot)),
+        fetch(new URL("arsiv-en.json", archiveRoot)),
+        fetch(new URL("issues-en.json", archiveRoot)).catch(() => null),
       ]);
       if (!response.ok || !translationsResponse.ok) {
         throw new Error(`HTTP ${!response.ok ? response.status : translationsResponse.status}`);
@@ -987,8 +958,7 @@
     handleSearchSubmit,
   };
 
-  // Sync theme toggle icon and labels immediately before render/DOMContentLoaded
-  updateThemeUI(getActiveTheme());
+  syncThemeUI();
 
   // Start
   document.addEventListener("DOMContentLoaded", () => {

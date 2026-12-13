@@ -1,13 +1,10 @@
 (() => {
   "use strict";
 
-  const THEME_STORAGE_KEY = "tipografi-archive-theme";
-  const SUN_SVG = `<circle cx="12" cy="12" r="3.5"/><path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"/>`;
-  const MOON_SVG = `<path d="M20.1 15.2A8.4 8.4 0 0 1 8.8 3.9 8.5 8.5 0 1 0 20.1 15.2Z"/>`;
+  const THEME_STORAGE_KEY = "ttt-theme";
   const status = document.getElementById("issue-status");
   const content = document.getElementById("issue-content");
   const themeButton = document.getElementById("theme-toggle");
-  const themeIcon = document.getElementById("theme-icon");
 
   function escapeHtml(value) {
     return String(value).replace(/[&<>"']/g, (char) => ({
@@ -113,20 +110,35 @@
     return html.join("\n");
   }
 
-  function updateTheme(theme) {
-    document.documentElement.setAttribute("data-theme", theme);
-    const isDark = theme === "dark";
-    themeIcon.innerHTML = isDark ? SUN_SVG : MOON_SVG;
-    themeButton.setAttribute("aria-label", isDark ? "Switch to light mode" : "Switch to dark mode");
-    themeButton.title = isDark ? "Switch to light mode" : "Switch to dark mode";
+  function syncThemeUI() {
+    const isDark = document.documentElement.dataset.theme === "dark";
+    const label = isDark ? "Switch to light mode" : "Switch to dark mode";
+    themeButton.setAttribute("aria-pressed", String(isDark));
+    themeButton.setAttribute("aria-label", label);
+    themeButton.title = label;
+    const themeMeta = document.querySelector('meta[name="theme-color"]');
+    if (themeMeta) themeMeta.content = isDark ? "#121212" : "#F7F8F5";
   }
 
   themeButton.addEventListener("click", () => {
-    const next = document.documentElement.getAttribute("data-theme") === "dark" ? "light" : "dark";
-    localStorage.setItem(THEME_STORAGE_KEY, next);
-    updateTheme(next);
+    const next = document.documentElement.dataset.theme === "dark" ? "light" : "dark";
+    if (next === "dark") {
+      document.documentElement.dataset.theme = "dark";
+    } else {
+      delete document.documentElement.dataset.theme;
+    }
+    try {
+      localStorage.setItem(THEME_STORAGE_KEY, next);
+    } catch (_) {}
+
+    const url = new URL(window.location.href);
+    if (url.searchParams.has("theme")) {
+      url.searchParams.delete("theme");
+      window.history.replaceState(window.history.state, "", url);
+    }
+    syncThemeUI();
   });
-  updateTheme(document.documentElement.getAttribute("data-theme") || "light");
+  syncThemeUI();
 
   async function loadIssue() {
     const params = new URLSearchParams(window.location.search);
@@ -136,13 +148,14 @@
       throw new Error("Choose a valid issue from the archive.");
     }
 
-    const manifestResponse = await fetch("issues-en.json");
+    const manifestUrl = new URL("../issues-en.json", document.baseURI);
+    const manifestResponse = await fetch(manifestUrl);
     if (!manifestResponse.ok) throw new Error("The issue index could not be loaded.");
     const manifest = await manifestResponse.json();
     const issue = manifest.issues.find((entry) => entry.year === year && entry.month === month);
     if (!issue) throw new Error("An English translation for this issue could not be found.");
 
-    const issueResponse = await fetch(issue.path);
+    const issueResponse = await fetch(new URL(issue.path, manifestUrl));
     if (!issueResponse.ok) throw new Error("The English issue text could not be loaded.");
     const markdown = await issueResponse.text();
     content.innerHTML = renderMarkdown(markdown);
